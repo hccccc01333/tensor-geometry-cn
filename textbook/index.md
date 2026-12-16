@@ -52,7 +52,7 @@ features:
 | 第一卷样章（张量是什么、张量积与张量收缩） | 初稿可读 | [第 1 章](/01-tensor-spectrum/01-what-is-a-tensor) |
 | 交互实验：矩阵作为二阶张量收缩 | 可运行 | [实验总览](/experiments/) |
 | 其余 51 章 | 目录占位，待逐章融合编写 | [编写规范](/00-introduction/writing-guide) |
-| PDF 下载 | 等待正文成稿后构建 | 构建脚本路线见仓库 README |
+| PDF 样章预览 | [下载 v0.1.0（17 页）](/downloads/tensor-geometry-cn-preview-v0.1.pdf) | 仅含已完成样章，非完稿教材 |
 
 > [!WARNING]
 > 本教材不构成对 OpenAI 预印本中任何数学结论的独立验证。所有来自预印本的命题都以“论文声明”或“形式化范围”标注，具体证明与版本仍需逐项核对。

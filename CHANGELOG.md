@@ -23,6 +23,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/).
 - 交互实验：二阶张量收缩（可调维度、逐步求和、运算次数）。
 - Python 标准库实验、单元测试与仓库一致性检查脚本。
 - 最小 Lean 4 定义/引理与验证范围说明。
+- 由样章 Markdown 生成的 17 页 PDF 预览版。
 - 来源登记体系、BibTeX、访问日志、许可与再发行政策。
 - Issue / PR 模板、Dependabot、行为准则、引用文件。
 

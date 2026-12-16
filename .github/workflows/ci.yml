@@ -24,12 +24,14 @@ jobs:
           version: 11.28.5
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: pnpm
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
       - name: Build site
         run: pnpm build
+      - name: Test interactive computation core
+        run: pnpm test:ts
 
   checks:
     name: Tests and repository checks

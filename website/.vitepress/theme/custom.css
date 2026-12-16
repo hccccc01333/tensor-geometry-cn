@@ -72,3 +72,103 @@
     width: 100%;
   }
 }
+
+@media print {
+  .VPNav,
+  .VPSidebar,
+  .VPLocalNav,
+  .VPDocAside,
+  .VPFooter,
+  .VPBackdrop,
+  .VPDoc .aside {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+  }
+
+  .VPContent,
+  .VPDoc {
+    padding: 0 !important;
+  }
+
+  .VPDoc .container,
+  .VPDoc .content,
+  .VPDoc .content-container {
+    max-width: none !important;
+    margin: 0 !important;
+  }
+
+  .vp-doc {
+    padding: 0 !important;
+    font-size: 10.5pt;
+  }
+
+  .vp-doc h1 {
+    margin-top: 1.2cm;
+    font-size: 22pt;
+    break-before: page;
+  }
+
+  .vp-doc h1:first-child {
+    break-before: auto;
+  }
+
+  .vp-doc h2 {
+    margin-top: 1.1cm;
+    font-size: 15pt;
+    break-after: avoid;
+  }
+
+  .vp-doc h3 {
+    font-size: 12pt;
+    break-after: avoid;
+  }
+
+  .vp-doc pre,
+  .vp-doc table,
+  .vp-doc img,
+  .vp-doc .custom-block,
+  .vp-doc .tc-lab {
+    break-inside: avoid;
+  }
+
+  .vp-doc a {
+    color: #111 !important;
+    text-decoration: none !important;
+  }
+
+  .vp-doc .tc-lab {
+    box-shadow: none;
+  }
+
+  .vp-doc .tc-lab .tc-controls,
+  .vp-doc .tc-lab .tc-stepper-row,
+  .vp-doc .tc-lab .tc-button {
+    display: none !important;
+  }
+
+  .vp-doc .tc-lab {
+    padding: 0.75rem;
+  }
+
+  .vp-doc .tc-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+
+  .vp-doc .tc-matrices {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .vp-doc .tc-matrix {
+    font-size: 0.65rem;
+  }
+
+  .vp-doc .tc-matrix th,
+  .vp-doc .tc-matrix td {
+    min-width: 1.55rem;
+    padding: 0.2rem;
+  }
+}

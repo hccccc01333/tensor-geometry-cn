@@ -144,6 +144,9 @@ def main() -> None:
             total += 1
 
     # No PDFs under version control; the check is against the working tree only.
+    allowed_pdfs = {
+        Path("textbook/public/downloads/tensor-geometry-cn-preview-v0.1.pdf")
+    }
     pdfs = [
         path
         for path in ROOT.rglob("*.pdf")
@@ -151,6 +154,7 @@ def main() -> None:
         and "node_modules" not in path.parts
         and ".vitepress" not in path.parts
         and "dist" not in path.parts
+        and path.relative_to(ROOT) not in allowed_pdfs
     ]
     if pdfs:
         fail(

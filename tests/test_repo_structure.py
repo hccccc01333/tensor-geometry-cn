@@ -133,10 +133,14 @@ class RepositoryFilesTests(unittest.TestCase):
 
     def test_no_third_party_pdf_archived(self) -> None:
         ignored = {"node_modules", ".git", "dist", ".vitepress", "__pycache__", ".venv"}
+        allowed = {
+            Path("textbook/public/downloads/tensor-geometry-cn-preview-v0.1.pdf")
+        }
         pdfs = [
             path
             for path in ROOT.rglob("*.pdf")
             if not any(part in ignored for part in path.relative_to(ROOT).parts)
+            and path.relative_to(ROOT) not in allowed
         ]
         self.assertEqual(pdfs, [], "Do not commit third-party PDFs without verified permission.")
 

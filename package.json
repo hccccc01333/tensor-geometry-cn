@@ -11,8 +11,9 @@
     "build": "vitepress build website",
     "preview": "vitepress preview website",
     "test": "python -m unittest discover -s tests -v",
+    "test:ts": "node --test tests/tensorContraction.test.ts",
     "check": "python scripts/check_repo.py",
-    "verify": "pnpm build && pnpm test && pnpm check"
+    "verify": "pnpm build && pnpm test && pnpm test:ts && pnpm check"
   },
   "devDependencies": {
     "@traptitech/markdown-it-katex": "^3.6.0",

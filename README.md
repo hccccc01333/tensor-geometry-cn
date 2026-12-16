@@ -16,6 +16,7 @@
 [**在线阅读**](https://hccccc01333.github.io/tensor-geometry-cn/) ·
 [**样章**](https://hccccc01333.github.io/tensor-geometry-cn/01-tensor-spectrum/01-what-is-a-tensor.html) ·
 [**交互实验**](https://hccccc01333.github.io/tensor-geometry-cn/experiments/) ·
+[**PDF 样章预览**](textbook/public/downloads/tensor-geometry-cn-preview-v0.1.pdf) ·
 [**资料体系**](https://hccccc01333.github.io/tensor-geometry-cn/sources/) ·
 [**贡献指南**](CONTRIBUTING.md)
 
@@ -76,6 +77,7 @@
 | [第 1 章 张量是什么](textbook/01-tensor-spectrum/01-what-is-a-tensor.md) | 多重线性定义、坐标、秩、简单张量、图示、Lean 最小示例 |
 | [第 2 章 张量积与张量收缩](textbook/01-tensor-spectrum/02-tensor-product-contraction.md) | 泛性质、指标收缩、矩阵乘法；内嵌交互实验 |
 | [实验总览](textbook/experiments/index.md) | 调整 $i,j,k$ 维度，逐步执行矩阵收缩，观察运算次数 |
+| [PDF 样章预览](textbook/public/downloads/tensor-geometry-cn-preview-v0.1.pdf) | 仅含已完成样章的 17 页 PDF，用于演示版式；不是完稿教材 |
 | [资料体系](textbook/sources/index.md) | 官方论文家族 379–385、核心教材、经典文献、访问记录 |
 | [编写规范](textbook/00-introduction/writing-guide.md) | 多源融合流程、确定性标签、质量红线、检查清单 |
 | [术语库](textbook/glossary/index.md) | 中英文术语、符号与状态 |
