@@ -9,7 +9,7 @@ status: drafting
 **Tensors and the Asymptotic Spectrum**
 
 > [!INFO] 本卷状态
-> 共 8 章。第 1、2 章已有可读样章；第 3–8 章为目录占位。样章完成后，先根据读者反馈与源文核对修订，再进入下一批章节。
+> 共 8 章。第 1–2 章为样章（status: sample），第 3–8 章为初稿（status: draft）；全部章节仍需按来源逐条审校。
 
 ## 本卷要解决的问题
 
@@ -33,12 +33,12 @@ status: drafting
 | ---: | --- | --- | --- |
 | 1 | [张量是什么](/01-tensor-spectrum/01-what-is-a-tensor) | **样章** | 多重线性定义、坐标、简单张量与张量秩 |
 | 2 | [张量积与张量收缩](/01-tensor-spectrum/02-tensor-product-contraction) | **样章** | 泛性质、坐标收缩、矩阵乘法与张量网络；含交互实验 |
-| 3 | [张量秩与边界秩](/01-tensor-spectrum/03-rank-and-border-rank) | 待编写 | 从精确秩过渡到边界秩与通用性 |
-| 4 | [张量限制与退化](/01-tensor-spectrum/04-restriction-and-degeneration) | 待编写 | 局部映射、$\preceq$ 与退化 |
-| 5 | [张量的直和与直积](/01-tensor-spectrum/05-direct-sum-and-product) | 待编写 | 两种运算与次可加性 |
-| 6 | [半环与预序结构](/01-tensor-spectrum/06-semirings-and-preorders) | 待编写 | 渐近谱的代数语言 |
-| 7 | [Strassen 渐近谱](/01-tensor-spectrum/07-strassen-asymptotic-spectrum) | 待编写 | 谱点、渐近限制与渐近谱 |
-| 8 | [谱泛函与渐近复杂度](/01-tensor-spectrum/08-spectral-functionals-and-complexity) | 待编写 | 谱泛函、复杂度的谱上界与几何化动机 |
+| 3 | [张量秩与边界秩](/01-tensor-spectrum/03-rank-and-border-rank) | 初稿 | 从精确秩过渡到边界秩与通用性 |
+| 4 | [张量限制与退化](/01-tensor-spectrum/04-restriction-and-degeneration) | 初稿 | 局部映射、$\preceq$ 与退化 |
+| 5 | [张量的直和与直积](/01-tensor-spectrum/05-direct-sum-and-product) | 初稿 | 两种运算与次可加性 |
+| 6 | [半环与预序结构](/01-tensor-spectrum/06-semirings-and-preorders) | 初稿 | 渐近谱的代数语言 |
+| 7 | [Strassen 渐近谱](/01-tensor-spectrum/07-strassen-asymptotic-spectrum) | 初稿 | 谱点、渐近限制与渐近谱 |
+| 8 | [谱泛函与渐近复杂度](/01-tensor-spectrum/08-spectral-functionals-and-complexity) | 初稿 | 谱泛函、复杂度的谱上界与几何化动机 |
 
 ## 学习目标
 

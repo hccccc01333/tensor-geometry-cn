@@ -5,8 +5,8 @@ abstract: "面向 OpenAI 张量几何研究体系的中文交互式开源教材�
 type: book
 authors:
   - name: "tensor-geometry-cn contributors"
-version: "0.1.0"
-date-released: 2026-12-16
+version: "0.2.0"
+date-released: 2026-12-17
 license: CC-BY-4.0
 license-url: "https://creativecommons.org/licenses/by/4.0/"
 repository-code: "https://github.com/hccccc01333/tensor-geometry-cn"

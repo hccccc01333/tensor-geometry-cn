@@ -20,7 +20,7 @@
 | Python / SymPy / SageMath | `experiments/python/` + `tests/` | 可复现，测试通过，注明与交互实验的对应 |
 | Lean 4 | `lean/` | CI 可编译，范围声明清楚，不夸大覆盖 |
 | 术语与翻译 | `glossary/terms.yaml` | 中英一致、无歧义、附来源 |
-| 目录调整 | `website/catalog.json` | 同步占位章与导航 |
+| 目录调整 | `website/catalog.json` | 同步章节状态与导航 |
 
 ## 写作与审校红线
 

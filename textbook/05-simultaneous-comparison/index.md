@@ -9,7 +9,7 @@ status: planned
 **Simultaneous Adelic Comparison (SAC)**
 
 > [!INFO] 本卷状态
-> 共 6 章，目前全部为目录占位。本卷依赖第四卷的阿代尔比较；主要来源是 2026-12-14 公开的同时阿代尔比较与绝对谱高度论文。
+> 共 6 章，均已有初稿（status: draft）。本卷依赖第四卷的阿代尔比较；主要来源是 2026-12-14 公开的同时阿代尔比较与绝对谱高度论文。
 
 ## 本卷要解决的问题
 
@@ -29,12 +29,12 @@ status: planned
 
 | 章 | 标题 | 状态 | 主要来源 |
 | ---: | --- | --- | --- |
-| 1 | [从单一比较到同时比较](/05-simultaneous-comparison/01-from-single-to-simultaneous) | 待编写 | 英文导论；SAC 论文 |
-| 2 | [多重局部约束](/05-simultaneous-comparison/02-multiple-local-constraints) | 待编写 | SAC 论文 |
-| 3 | [同时算术逼近](/05-simultaneous-comparison/03-simultaneous-arithmetic-approximation) | 待编写 | SAC 论文 |
-| 4 | [绝对谱高度](/05-simultaneous-comparison/04-absolute-spectral-height) | 待编写 | *Absolute spectral height inequalities on the projective line* |
-| 5 | [核心定理及证明](/05-simultaneous-comparison/05-core-theorem-and-proof) | 待编写 | SAC 论文 |
-| 6 | [原始论文精读](/05-simultaneous-comparison/06-paper-reading) | 待编写 | SAC 与绝对谱高度论文 |
+| 1 | [从单一比较到同时比较](/05-simultaneous-comparison/01-from-single-to-simultaneous) | 初稿 | 英文导论；SAC 论文 |
+| 2 | [多重局部约束](/05-simultaneous-comparison/02-multiple-local-constraints) | 初稿 | SAC 论文 |
+| 3 | [同时算术逼近](/05-simultaneous-comparison/03-simultaneous-arithmetic-approximation) | 初稿 | SAC 论文 |
+| 4 | [绝对谱高度](/05-simultaneous-comparison/04-absolute-spectral-height) | 初稿 | *Absolute spectral height inequalities on the projective line* |
+| 5 | [核心定理及证明](/05-simultaneous-comparison/05-core-theorem-and-proof) | 初稿 | SAC 论文 |
+| 6 | [原始论文精读](/05-simultaneous-comparison/06-paper-reading) | 初稿 | SAC 与绝对谱高度论文 |
 
 ## 主要来源
 

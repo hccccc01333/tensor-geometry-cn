@@ -133,11 +133,13 @@ def main() -> None:
                 fail(f"frontmatter title mismatch: {path.relative_to(ROOT)}")
             if f"status: {chapter['status']}" not in text:
                 fail(f"frontmatter status mismatch: {path.relative_to(ROOT)}")
-            if chapter["status"] == "sample":
+            if chapter["status"] in {"sample", "draft"}:
                 samples.append(path)
                 for module in MODULES:
                     if not re.search(rf"(?m)^## 0[1-8] {re.escape(module)}$", text):
-                        fail(f"sample chapter missing module '{module}': {path.relative_to(ROOT)}")
+                        fail(f"written chapter missing module '{module}': {path.relative_to(ROOT)}")
+                if "目录占位" in text:
+                    fail(f"written chapter still has placeholder text: {path.relative_to(ROOT)}")
             elif chapter["status"] == "planned":
                 if "目录占位（待核）" not in text:
                     fail(f"planned chapter missing placeholder marker: {path.relative_to(ROOT)}")
@@ -169,8 +171,9 @@ def main() -> None:
     print("tensor-geometry-cn repository check")
     print(f"  volumes: {len(volumes)}")
     print(f"  chapters: {total}")
-    print(f"  sample chapters: {len(samples)}")
-    print(f"  planned chapters: {total - len(samples)}")
+    written = sum(1 for v in volumes for c in v["chapters"] if c["status"] in {"sample", "draft"})
+    print(f"  written chapters: {written} (sample/draft)")
+    print(f"  planned chapters: {total - written}")
     print("  placeholders and frontmatter: OK")
     print("  required structure: OK")
     print("  no PDFs archived: OK")

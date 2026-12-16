@@ -9,7 +9,7 @@ status: planned
 **Adelic Comparison (AC)**
 
 > [!INFO] 本卷状态
-> 共 8 章，目前全部为目录占位。本卷从数域、局部域与乘积公式出发，进入张量与 Hodge 滤过的阿代尔比较。
+> 共 8 章，均已有初稿（status: draft）。本卷从数域、局部域与乘积公式出发，进入张量与 Hodge 滤过的阿代尔比较。
 
 ## 本卷要解决的问题
 
@@ -31,14 +31,14 @@ ATG 的域迹方法把共轭嵌入与单个素数处的整除性放在同一本�
 
 | 章 | 标题 | 状态 | 主要来源 |
 | ---: | --- | --- | --- |
-| 1 | [数域与局部域](/04-adelic-comparison/01-number-fields-and-local-fields) | 待编写 | Neukirch；Serre, *Local Fields* |
-| 2 | [乘积公式](/04-adelic-comparison/02-product-formula) | 待编写 | 英文导论 Ch. 13；Neukirch |
-| 3 | [阿代尔的数学直觉](/04-adelic-comparison/03-adelic-intuition) | 待编写 | Weil, *Basic Number Theory*；AC 论文 |
-| 4 | [算术高度](/04-adelic-comparison/04-arithmetic-heights) | 待编写 | Bombieri & Gubler；英文导论 Ch. 13 |
-| 5 | [周期与 Hodge 滤过](/04-adelic-comparison/05-periods-and-hodge-filtrations) | 待编写 | Voisin；Kontsevich & Zagier；AC 论文 |
-| 6 | [张量的阿代尔比较](/04-adelic-comparison/06-adelic-comparison-for-tensors) | 待编写 | AC 论文 |
-| 7 | [核心定理及证明](/04-adelic-comparison/07-core-theorem-and-proof) | 待编写 | AC 论文 |
-| 8 | [原始论文精读](/04-adelic-comparison/08-paper-reading) | 待编写 | AC 论文全文 |
+| 1 | [数域与局部域](/04-adelic-comparison/01-number-fields-and-local-fields) | 初稿 | Neukirch；Serre, *Local Fields* |
+| 2 | [乘积公式](/04-adelic-comparison/02-product-formula) | 初稿 | 英文导论 Ch. 13；Neukirch |
+| 3 | [阿代尔的数学直觉](/04-adelic-comparison/03-adelic-intuition) | 初稿 | Weil, *Basic Number Theory*；AC 论文 |
+| 4 | [算术高度](/04-adelic-comparison/04-arithmetic-heights) | 初稿 | Bombieri & Gubler；英文导论 Ch. 13 |
+| 5 | [周期与 Hodge 滤过](/04-adelic-comparison/05-periods-and-hodge-filtrations) | 初稿 | Voisin；Kontsevich & Zagier；AC 论文 |
+| 6 | [张量的阿代尔比较](/04-adelic-comparison/06-adelic-comparison-for-tensors) | 初稿 | AC 论文 |
+| 7 | [核心定理及证明](/04-adelic-comparison/07-core-theorem-and-proof) | 初稿 | AC 论文 |
+| 8 | [原始论文精读](/04-adelic-comparison/08-paper-reading) | 初稿 | AC 论文全文 |
 
 ## 主要来源
 

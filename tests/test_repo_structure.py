@@ -52,18 +52,18 @@ class CatalogTests(unittest.TestCase):
                 self.assertIn(f'title: "第 {chapter["number"]} 章 {chapter["title"]}"', text)
                 self.assertIn(f"status: {chapter['status']}", text)
 
-    def test_sample_chapters_have_eight_modules(self) -> None:
-        sample_paths = []
+    def test_written_chapters_have_eight_modules(self) -> None:
+        written_paths = []
         for volume in CATALOG["volumes"]:
             for chapter in volume["chapters"]:
-                if chapter["status"] != "sample":
+                if chapter["status"] not in {"sample", "draft"}:
                     continue
                 path = (
                     TEXTBOOK
                     / volume["dir"]
                     / f"{chapter['number']:02d}-{chapter['slug']}.md"
                 )
-                sample_paths.append(path)
+                written_paths.append(path)
                 text = path.read_text(encoding="utf-8")
                 for title in [
                     "数学直觉",
@@ -80,7 +80,7 @@ class CatalogTests(unittest.TestCase):
                         rf"(?m)^## 0[1-8] {re.escape(title)}$",
                         f"{path.relative_to(ROOT)} missing module {title}",
                     )
-        self.assertGreaterEqual(len(sample_paths), 2)
+        self.assertEqual(len(written_paths), 53)
 
     def test_planned_chapters_are_placeholders(self) -> None:
         for volume in CATALOG["volumes"]:
@@ -95,6 +95,20 @@ class CatalogTests(unittest.TestCase):
                 text = path.read_text(encoding="utf-8")
                 self.assertIn("目录占位（待核）", text)
                 self.assertIn("sources: []", text)
+
+    def test_no_placeholder_markers_in_written_chapters(self) -> None:
+        for volume in CATALOG["volumes"]:
+            for chapter in volume["chapters"]:
+                if chapter["status"] == "planned":
+                    continue
+                path = (
+                    TEXTBOOK
+                    / volume["dir"]
+                    / f"{chapter['number']:02d}-{chapter['slug']}.md"
+                )
+                text = path.read_text(encoding="utf-8")
+                self.assertNotIn("目录占位（待核）", text)
+                self.assertNotIn("目录占位", text)
 
 
 class RepositoryFilesTests(unittest.TestCase):

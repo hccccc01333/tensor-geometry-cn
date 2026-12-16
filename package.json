@@ -1,6 +1,6 @@
 {
   "name": "tensor-geometry-cn",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "《张量几何：从入门到前沿》中文开源教材：VitePress + KaTeX + 交互实验 + Python + Lean 4。",

@@ -44,15 +44,15 @@ features:
 
 ## 现在读到什么程度
 
-这是一个**公开设计稿 + 样章阶段**的仓库，而不是已经完稿的 53 章教材。
+这是一个**初稿阶段**的仓库：53 章都有内容，但不是已经过同行审查的完稿教材。
 
 | 部分 | 状态 | 入口 |
 | --- | --- | --- |
-| 六卷目录、来源体系、编写规范、仓库结构 | 已建立 | [教材总目录](/00-introduction/curriculum) · [资料体系](/sources/) |
-| 第一卷样章（张量是什么、张量积与张量收缩） | 初稿可读 | [第 1 章](/01-tensor-spectrum/01-what-is-a-tensor) |
+| 六卷 53 章初稿、来源体系、编写规范、仓库结构 | 已建立 | [教材总目录](/00-introduction/curriculum) · [资料体系](/sources/) |
+| 第一卷 第 1–2 章样章 | 可读 | [第 1 章](/01-tensor-spectrum/01-what-is-a-tensor) |
 | 交互实验：矩阵作为二阶张量收缩 | 可运行 | [实验总览](/experiments/) |
-| 其余 51 章 | 目录占位，待逐章融合编写 | [编写规范](/00-introduction/writing-guide) |
-| PDF 样章预览 | [下载 v0.1.0（17 页）](/downloads/tensor-geometry-cn-preview-v0.1.pdf) | 仅含已完成样章，非完稿教材 |
+| 其余 51 章初稿 | 八模块初稿，待数学/来源审校 | [第 3–8 章](/01-tensor-spectrum/03-rank-and-border-rank) · [第二卷起](/02-euclidean-tensor-geometry/) |
+| PDF 样章预览 | [下载 v0.1.0（17 页）](/downloads/tensor-geometry-cn-preview-v0.1.pdf) | 仅含样章；全本 PDF 待正式生成 |
 
 > [!WARNING]
 > 本教材不构成对 OpenAI 预印本中任何数学结论的独立验证。所有来自预印本的命题都以“论文声明”或“形式化范围”标注，具体证明与版本仍需逐项核对。

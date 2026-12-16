@@ -22,10 +22,10 @@
 
 ---
 
-> [!IMPORTANT] 当前是公开设计稿与样章阶段，不是完稿教材
-> 仓库已经建立六卷 53 章目录、来源体系、编写规范、站点、交互实验和 CI；
-> 目前只有**第一卷 第 1–2 章**为可读样章，其余 51 章为**目录占位**。
-> 本仓库不是 OpenAI 官方项目；不构成对任何研究预印本结论的独立验证。
+> [!IMPORTANT] 当前是初稿阶段，不是经过同行审查的完稿教材
+> 六卷 53 章现在都有八模块初稿：**第一卷 第 1–2 章为样章**，其余 51 章为 `draft` 初稿。
+> 初稿已整理定义、定理陈述、证明路线与来源表，但大量研究性证明仍是论文声明/结构导读，
+> 尚未完成逐条数学审校与形式化核对。本仓库不是 OpenAI 官方项目；不构成对任何研究预印本结论的独立验证。
 
 ## 项目定位
 
@@ -43,12 +43,12 @@
 
 | 卷 | 名称 | 教学目标 | 章数 | 状态 |
 | ---: | --- | --- | ---: | --- |
-| 1 | [张量与渐近谱](textbook/01-tensor-spectrum/index.md) | 补齐理解新理论所需的数学基础 | 8 | 第 1–2 章样章，其余待写 |
-| 2 | [欧氏张量几何（ETG）](textbook/02-euclidean-tensor-geometry/index.md) | 理解几何谱、共享指标与几何成本 | 9 | 目录占位 |
-| 3 | [算术张量几何（ATG）](textbook/03-arithmetic-tensor-geometry/index.md) | 理解算术误差、整除性与算术逼近 | 9 | 目录占位 |
-| 4 | [阿代尔比较（AC）](textbook/04-adelic-comparison/index.md) | 理解局部域、整体域与比较理论 | 8 | 目录占位 |
-| 5 | [同时阿代尔比较（SAC）](textbook/05-simultaneous-comparison/index.md) | 理解多重算术约束下的理论推广 | 6 | 目录占位 |
-| 6 | [数学应用与研究前沿](textbook/06-applications/index.md) | 阅读 OpenAI 相关论文及其证明 | 13 | 目录占位 |
+| 1 | [张量与渐近谱](textbook/01-tensor-spectrum/index.md) | 补齐理解新理论所需的数学基础 | 8 | 第 1–2 章样章；第 3–8 章初稿 |
+| 2 | [欧氏张量几何（ETG）](textbook/02-euclidean-tensor-geometry/index.md) | 理解几何谱、共享指标与几何成本 | 9 | 全部初稿 |
+| 3 | [算术张量几何（ATG）](textbook/03-arithmetic-tensor-geometry/index.md) | 理解算术误差、整除性与算术逼近 | 9 | 全部初稿 |
+| 4 | [阿代尔比较（AC）](textbook/04-adelic-comparison/index.md) | 理解局部域、整体域与比较理论 | 8 | 全部初稿 |
+| 5 | [同时阿代尔比较（SAC）](textbook/05-simultaneous-comparison/index.md) | 理解多重算术约束下的理论推广 | 6 | 全部初稿 |
+| 6 | [数学应用与研究前沿](textbook/06-applications/index.md) | 阅读 OpenAI 相关论文及其证明 | 13 | 全部初稿 |
 
 完整章目见[教材总目录](textbook/00-introduction/curriculum.md)或站点目录页。
 **章名是拟定标题**；正式写作时按原始论文的定义、定理与适用条件重新核定，不把研究主题直接当作已成立的数学结论。
@@ -111,7 +111,7 @@ tensor-geometry-cn/
 ├── errata/                 # 勘误、已知问题
 ├── website/                # VitePress 配置、主题与自定义 Vue 组件
 ├── tests/                  # Python 测试与结构校验
-├── scripts/                # 生成占位章、检查仓库结构等工具
+├── scripts/                # 章节生成辅助、检查仓库结构等工具
 └── .github/                # CI、Pages、Issue / PR 模板、Dependabot
 ```
 
@@ -127,7 +127,7 @@ pnpm dev          # 本地预览站点
 pnpm build        # 构建静态站点到 website/.vitepress/dist
 pnpm test         # Python 实验测试
 pnpm test:ts      # 交互实验 TypeScript 核心测试（Node 24）
-pnpm check        # 仓库结构、catalog 与占位章一致性检查
+pnpm check        # 仓库结构、catalog 与章节一致性检查
 ```
 
 单独运行 Python 实验：
@@ -167,6 +167,6 @@ lake build
 
 ---
 
-**当前版本**：v0.1.0（公开设计稿 + 样章，2026-12-16）  
+**当前版本**：v0.2.0（53 章初稿，2026-12-17）  
 **仓库**：<https://github.com/hccccc01333/tensor-geometry-cn>  
 **站点**：<https://hccccc01333.github.io/tensor-geometry-cn/>

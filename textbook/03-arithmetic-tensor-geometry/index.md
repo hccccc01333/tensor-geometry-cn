@@ -9,7 +9,7 @@ status: planned
 **Arithmetic Tensor Geometry (ATG)**
 
 > [!INFO] 本卷状态
-> 共 9 章，目前全部为目录占位。本卷把第二卷的欧氏几何与整除、赋值、$p$-adic 结构结合起来；数学内容较新，编写时必须逐条核对原文。
+> 共 9 章，均已有初稿（status: draft）。本卷把第二卷的欧氏几何与整除、赋值、$p$-adic 结构结合起来；数学内容较新，阅读时必须逐条核对原文。
 
 ## 本卷要解决的问题
 
@@ -32,15 +32,15 @@ status: planned
 
 | 章 | 标题 | 状态 | 主要来源 |
 | ---: | --- | --- | --- |
-| 1 | [从欧氏几何到算术几何](/03-arithmetic-tensor-geometry/01-from-euclidean-to-arithmetic) | 待编写 | 英文导论 Ch. 8、Ch. 10；ATG 论文 |
-| 2 | [素数、整除性与赋值](/03-arithmetic-tensor-geometry/02-primes-divisibility-valuations) | 待编写 | Neukirch；Gouvêa；ATG 论文 |
-| 3 | [p-adic 数与超度量](/03-arithmetic-tensor-geometry/03-p-adic-numbers-ultrametric) | 待编写 | Gouvêa；Serre |
-| 4 | [欧氏误差与算术误差](/03-arithmetic-tensor-geometry/04-euclidean-and-arithmetic-errors) | 待编写 | 英文导论 Ch. 8；ATG 论文 |
-| 5 | [双重误差框架](/03-arithmetic-tensor-geometry/05-two-error-framework) | 待编写 | 英文导论 Ch. 8–9；ATG 论文 |
-| 6 | [算术张量成本](/03-arithmetic-tensor-geometry/06-arithmetic-tensor-cost) | 待编写 | ATG 论文 |
-| 7 | [算术逼近](/03-arithmetic-tensor-geometry/07-arithmetic-approximation) | 待编写 | ATG 论文；英文导论 Ch. 10–11 |
-| 8 | [核心定理及证明](/03-arithmetic-tensor-geometry/08-core-theorem-and-proof) | 待编写 | ATG 论文 |
-| 9 | [原始论文精读](/03-arithmetic-tensor-geometry/09-paper-reading) | 待编写 | ATG 论文全文 |
+| 1 | [从欧氏几何到算术几何](/03-arithmetic-tensor-geometry/01-from-euclidean-to-arithmetic) | 初稿 | 英文导论 Ch. 8、Ch. 10；ATG 论文 |
+| 2 | [素数、整除性与赋值](/03-arithmetic-tensor-geometry/02-primes-divisibility-valuations) | 初稿 | Neukirch；Gouvêa；ATG 论文 |
+| 3 | [p-adic 数与超度量](/03-arithmetic-tensor-geometry/03-p-adic-numbers-ultrametric) | 初稿 | Gouvêa；Serre |
+| 4 | [欧氏误差与算术误差](/03-arithmetic-tensor-geometry/04-euclidean-and-arithmetic-errors) | 初稿 | 英文导论 Ch. 8；ATG 论文 |
+| 5 | [双重误差框架](/03-arithmetic-tensor-geometry/05-two-error-framework) | 初稿 | 英文导论 Ch. 8–9；ATG 论文 |
+| 6 | [算术张量成本](/03-arithmetic-tensor-geometry/06-arithmetic-tensor-cost) | 初稿 | ATG 论文 |
+| 7 | [算术逼近](/03-arithmetic-tensor-geometry/07-arithmetic-approximation) | 初稿 | ATG 论文；英文导论 Ch. 10–11 |
+| 8 | [核心定理及证明](/03-arithmetic-tensor-geometry/08-core-theorem-and-proof) | 初稿 | ATG 论文 |
+| 9 | [原始论文精读](/03-arithmetic-tensor-geometry/09-paper-reading) | 初稿 | ATG 论文全文 |
 
 ## 主要来源
 

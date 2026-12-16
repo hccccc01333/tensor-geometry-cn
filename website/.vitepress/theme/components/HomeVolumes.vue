@@ -10,9 +10,19 @@ const sampleCount = computed(() =>
     0,
   ),
 )
+const draftCount = computed(() =>
+  volumes.value.reduce(
+    (sum, volume) => sum + volume.chapters.filter((chapter) => chapter.status === 'draft').length,
+    0,
+  ),
+)
 const chapterCount = computed(() =>
   volumes.value.reduce((sum, volume) => sum + volume.chapters.length, 0),
 )
+
+function volumeDrafts(chapters: { status: string }[]) {
+  return chapters.filter((chapter) => chapter.status === 'draft').length
+}
 </script>
 
 <template>
@@ -23,7 +33,7 @@ const chapterCount = computed(() =>
       <p>
         从张量代数出发，经过欧氏张量几何、算术张量几何、阿代尔比较与同时比较，
         最后抵达复杂性、丢番图几何与解析数论的应用。当前共规划 {{ volumes.length }} 卷
-        {{ chapterCount }} 章，已开放样章 {{ sampleCount }} 章。
+        {{ chapterCount }} 章：{{ sampleCount }} 章样章，{{ draftCount }} 章初稿。
       </p>
     </div>
 
@@ -49,8 +59,8 @@ const chapterCount = computed(() =>
           >
             样章 · {{ chapter.title }}
           </span>
-          <span v-if="!volume.chapters.some((item) => item.status === 'sample')" class="planned-chip">
-            编写路线已列出
+          <span v-if="volumeDrafts(volume.chapters) > 0" class="planned-chip">
+            {{ volumeDrafts(volume.chapters) }} 章初稿
           </span>
         </div>
         <span class="volume-card__link">进入第 {{ volume.number }} 卷 <span aria-hidden="true">→</span></span>

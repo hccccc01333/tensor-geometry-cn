@@ -11,16 +11,62 @@
       "title": "张量与渐近谱",
       "english": "Tensors and the Asymptotic Spectrum",
       "goal": "补齐理解新理论所需的数学基础：张量、局部映射、秩与边界秩、渐近限制、半环与预序、Strassen 渐近谱与谱泛函。",
-      "sources": ["Strassen (1988)", "Landsberg", "Kolda & Bader", "Bürgisser–Clausen–Shokrollahi", "openai/math Family 379"],
+      "sources": [
+        "Strassen (1988)",
+        "Landsberg",
+        "Kolda & Bader",
+        "Bürgisser–Clausen–Shokrollahi",
+        "openai/math Family 379"
+      ],
       "chapters": [
-        { "number": 1, "slug": "what-is-a-tensor", "title": "张量是什么", "status": "sample" },
-        { "number": 2, "slug": "tensor-product-contraction", "title": "张量积与张量收缩", "status": "sample" },
-        { "number": 3, "slug": "rank-and-border-rank", "title": "张量秩与边界秩", "status": "planned" },
-        { "number": 4, "slug": "restriction-and-degeneration", "title": "张量限制与退化", "status": "planned" },
-        { "number": 5, "slug": "direct-sum-and-product", "title": "张量的直和与直积", "status": "planned" },
-        { "number": 6, "slug": "semirings-and-preorders", "title": "半环与预序结构", "status": "planned" },
-        { "number": 7, "slug": "strassen-asymptotic-spectrum", "title": "Strassen 渐近谱", "status": "planned" },
-        { "number": 8, "slug": "spectral-functionals-and-complexity", "title": "谱泛函与渐近复杂度", "status": "planned" }
+        {
+          "number": 1,
+          "slug": "what-is-a-tensor",
+          "title": "张量是什么",
+          "status": "sample"
+        },
+        {
+          "number": 2,
+          "slug": "tensor-product-contraction",
+          "title": "张量积与张量收缩",
+          "status": "sample"
+        },
+        {
+          "number": 3,
+          "slug": "rank-and-border-rank",
+          "title": "张量秩与边界秩",
+          "status": "draft"
+        },
+        {
+          "number": 4,
+          "slug": "restriction-and-degeneration",
+          "title": "张量限制与退化",
+          "status": "draft"
+        },
+        {
+          "number": 5,
+          "slug": "direct-sum-and-product",
+          "title": "张量的直和与直积",
+          "status": "draft"
+        },
+        {
+          "number": 6,
+          "slug": "semirings-and-preorders",
+          "title": "半环与预序结构",
+          "status": "draft"
+        },
+        {
+          "number": 7,
+          "slug": "strassen-asymptotic-spectrum",
+          "title": "Strassen 渐近谱",
+          "status": "draft"
+        },
+        {
+          "number": 8,
+          "slug": "spectral-functionals-and-complexity",
+          "title": "谱泛函与渐近复杂度",
+          "status": "draft"
+        }
       ]
     },
     {
@@ -30,17 +76,66 @@
       "title": "欧氏张量几何",
       "english": "Euclidean Tensor Geometry (ETG)",
       "goal": "从渐近谱走到欧氏几何：几何距离、凸包与平均宽度、共享指标的几何价格、张量网络、几何谱泛函与最优化。",
-      "sources": ["OpenAI, Euclidean Geometry in the Asymptotic Spectrum of Tensors (2026-11-24)", "Arithmetic Tensor Geometry Done Right, Ch. 1–7", "社区交互教材"],
+      "sources": [
+        "OpenAI, Euclidean Geometry in the Asymptotic Spectrum of Tensors (2026-11-24)",
+        "Arithmetic Tensor Geometry Done Right, Ch. 1–7",
+        "社区交互教材"
+      ],
       "chapters": [
-        { "number": 1, "slug": "from-spectrum-to-geometry", "title": "从张量渐近谱到几何空间", "status": "planned" },
-        { "number": 2, "slug": "distance-and-information-cost", "title": "几何距离与信息成本", "status": "planned" },
-        { "number": 3, "slug": "convex-hulls-and-mean-width", "title": "凸包与平均宽度", "status": "planned" },
-        { "number": 4, "slug": "geometric-price-of-shared-indices", "title": "共享指标的几何价格", "status": "planned" },
-        { "number": 5, "slug": "tensor-networks-and-geometry", "title": "张量网络与几何结构", "status": "planned" },
-        { "number": 6, "slug": "geometric-spectral-functionals", "title": "几何谱泛函", "status": "planned" },
-        { "number": 7, "slug": "lower-bounds-and-optimization", "title": "几何下界与最优化", "status": "planned" },
-        { "number": 8, "slug": "core-theorem-and-proof", "title": "核心定理及证明", "status": "planned" },
-        { "number": 9, "slug": "paper-reading", "title": "原始论文精读", "status": "planned" }
+        {
+          "number": 1,
+          "slug": "from-spectrum-to-geometry",
+          "title": "从张量渐近谱到几何空间",
+          "status": "draft"
+        },
+        {
+          "number": 2,
+          "slug": "distance-and-information-cost",
+          "title": "几何距离与信息成本",
+          "status": "draft"
+        },
+        {
+          "number": 3,
+          "slug": "convex-hulls-and-mean-width",
+          "title": "凸包与平均宽度",
+          "status": "draft"
+        },
+        {
+          "number": 4,
+          "slug": "geometric-price-of-shared-indices",
+          "title": "共享指标的几何价格",
+          "status": "draft"
+        },
+        {
+          "number": 5,
+          "slug": "tensor-networks-and-geometry",
+          "title": "张量网络与几何结构",
+          "status": "draft"
+        },
+        {
+          "number": 6,
+          "slug": "geometric-spectral-functionals",
+          "title": "几何谱泛函",
+          "status": "draft"
+        },
+        {
+          "number": 7,
+          "slug": "lower-bounds-and-optimization",
+          "title": "几何下界与最优化",
+          "status": "draft"
+        },
+        {
+          "number": 8,
+          "slug": "core-theorem-and-proof",
+          "title": "核心定理及证明",
+          "status": "draft"
+        },
+        {
+          "number": 9,
+          "slug": "paper-reading",
+          "title": "原始论文精读",
+          "status": "draft"
+        }
       ]
     },
     {
@@ -50,17 +145,67 @@
       "title": "算术张量几何",
       "english": "Arithmetic Tensor Geometry (ATG)",
       "goal": "把欧氏几何与整除、赋值、p-adic 结构结合；学习双误差分解、算术张量成本、算术逼近及核心定理。",
-      "sources": ["OpenAI, Arithmetic Tensor Geometry (2026-12-11)", "Arithmetic Tensor Geometry Done Right, Ch. 8–13", "Gouvêa", "Neukirch"],
+      "sources": [
+        "OpenAI, Arithmetic Tensor Geometry (2026-12-11)",
+        "Arithmetic Tensor Geometry Done Right, Ch. 8–13",
+        "Gouvêa",
+        "Neukirch"
+      ],
       "chapters": [
-        { "number": 1, "slug": "from-euclidean-to-arithmetic", "title": "从欧氏几何到算术几何", "status": "planned" },
-        { "number": 2, "slug": "primes-divisibility-valuations", "title": "素数、整除性与赋值", "status": "planned" },
-        { "number": 3, "slug": "p-adic-numbers-ultrametric", "title": "p-adic 数与超度量", "status": "planned" },
-        { "number": 4, "slug": "euclidean-and-arithmetic-errors", "title": "欧氏误差与算术误差", "status": "planned" },
-        { "number": 5, "slug": "two-error-framework", "title": "双重误差框架", "status": "planned" },
-        { "number": 6, "slug": "arithmetic-tensor-cost", "title": "算术张量成本", "status": "planned" },
-        { "number": 7, "slug": "arithmetic-approximation", "title": "算术逼近", "status": "planned" },
-        { "number": 8, "slug": "core-theorem-and-proof", "title": "核心定理及证明", "status": "planned" },
-        { "number": 9, "slug": "paper-reading", "title": "原始论文精读", "status": "planned" }
+        {
+          "number": 1,
+          "slug": "from-euclidean-to-arithmetic",
+          "title": "从欧氏几何到算术几何",
+          "status": "draft"
+        },
+        {
+          "number": 2,
+          "slug": "primes-divisibility-valuations",
+          "title": "素数、整除性与赋值",
+          "status": "draft"
+        },
+        {
+          "number": 3,
+          "slug": "p-adic-numbers-ultrametric",
+          "title": "p-adic 数与超度量",
+          "status": "draft"
+        },
+        {
+          "number": 4,
+          "slug": "euclidean-and-arithmetic-errors",
+          "title": "欧氏误差与算术误差",
+          "status": "draft"
+        },
+        {
+          "number": 5,
+          "slug": "two-error-framework",
+          "title": "双重误差框架",
+          "status": "draft"
+        },
+        {
+          "number": 6,
+          "slug": "arithmetic-tensor-cost",
+          "title": "算术张量成本",
+          "status": "draft"
+        },
+        {
+          "number": 7,
+          "slug": "arithmetic-approximation",
+          "title": "算术逼近",
+          "status": "draft"
+        },
+        {
+          "number": 8,
+          "slug": "core-theorem-and-proof",
+          "title": "核心定理及证明",
+          "status": "draft"
+        },
+        {
+          "number": 9,
+          "slug": "paper-reading",
+          "title": "原始论文精读",
+          "status": "draft"
+        }
       ]
     },
     {
@@ -70,16 +215,62 @@
       "title": "阿代尔比较",
       "english": "Adelic Comparison (AC)",
       "goal": "理解数域、局部域、乘积公式、算术高度与 Hodge 滤过，并进入张量阿代尔比较的核心定理。",
-      "sources": ["OpenAI, Adelic Comparison for Tensors and Hodge Filtrations (2026-12-11)", "Arithmetic Tensor Geometry Done Right, Ch. 13", "Neukirch", "Weil", "Voisin"],
+      "sources": [
+        "OpenAI, Adelic Comparison for Tensors and Hodge Filtrations (2026-12-11)",
+        "Arithmetic Tensor Geometry Done Right, Ch. 13",
+        "Neukirch",
+        "Weil",
+        "Voisin"
+      ],
       "chapters": [
-        { "number": 1, "slug": "number-fields-and-local-fields", "title": "数域与局部域", "status": "planned" },
-        { "number": 2, "slug": "product-formula", "title": "乘积公式", "status": "planned" },
-        { "number": 3, "slug": "adelic-intuition", "title": "阿代尔的数学直觉", "status": "planned" },
-        { "number": 4, "slug": "arithmetic-heights", "title": "算术高度", "status": "planned" },
-        { "number": 5, "slug": "periods-and-hodge-filtrations", "title": "周期与 Hodge 滤过", "status": "planned" },
-        { "number": 6, "slug": "adelic-comparison-for-tensors", "title": "张量的阿代尔比较", "status": "planned" },
-        { "number": 7, "slug": "core-theorem-and-proof", "title": "核心定理及证明", "status": "planned" },
-        { "number": 8, "slug": "paper-reading", "title": "原始论文精读", "status": "planned" }
+        {
+          "number": 1,
+          "slug": "number-fields-and-local-fields",
+          "title": "数域与局部域",
+          "status": "draft"
+        },
+        {
+          "number": 2,
+          "slug": "product-formula",
+          "title": "乘积公式",
+          "status": "draft"
+        },
+        {
+          "number": 3,
+          "slug": "adelic-intuition",
+          "title": "阿代尔的数学直觉",
+          "status": "draft"
+        },
+        {
+          "number": 4,
+          "slug": "arithmetic-heights",
+          "title": "算术高度",
+          "status": "draft"
+        },
+        {
+          "number": 5,
+          "slug": "periods-and-hodge-filtrations",
+          "title": "周期与 Hodge 滤过",
+          "status": "draft"
+        },
+        {
+          "number": 6,
+          "slug": "adelic-comparison-for-tensors",
+          "title": "张量的阿代尔比较",
+          "status": "draft"
+        },
+        {
+          "number": 7,
+          "slug": "core-theorem-and-proof",
+          "title": "核心定理及证明",
+          "status": "draft"
+        },
+        {
+          "number": 8,
+          "slug": "paper-reading",
+          "title": "原始论文精读",
+          "status": "draft"
+        }
       ]
     },
     {
@@ -89,14 +280,48 @@
       "title": "同时阿代尔比较",
       "english": "Simultaneous Adelic Comparison (SAC)",
       "goal": "从单一比较走向多重局部约束下的同时比较：同时算术逼近、绝对谱高度与 projective line 上的谱高度不等式。",
-      "sources": ["OpenAI, Simultaneous Adelic Comparison and Arithmetic Tensor Geometry (2026-12-14)", "OpenAI, Absolute Spectral Height Inequalities on the Projective Line (2026-12-14)", "openai/math Family 385"],
+      "sources": [
+        "OpenAI, Simultaneous Adelic Comparison and Arithmetic Tensor Geometry (2026-12-14)",
+        "OpenAI, Absolute Spectral Height Inequalities on the Projective Line (2026-12-14)",
+        "openai/math Family 385"
+      ],
       "chapters": [
-        { "number": 1, "slug": "from-single-to-simultaneous", "title": "从单一比较到同时比较", "status": "planned" },
-        { "number": 2, "slug": "multiple-local-constraints", "title": "多重局部约束", "status": "planned" },
-        { "number": 3, "slug": "simultaneous-arithmetic-approximation", "title": "同时算术逼近", "status": "planned" },
-        { "number": 4, "slug": "absolute-spectral-height", "title": "绝对谱高度", "status": "planned" },
-        { "number": 5, "slug": "core-theorem-and-proof", "title": "核心定理及证明", "status": "planned" },
-        { "number": 6, "slug": "paper-reading", "title": "原始论文精读", "status": "planned" }
+        {
+          "number": 1,
+          "slug": "from-single-to-simultaneous",
+          "title": "从单一比较到同时比较",
+          "status": "draft"
+        },
+        {
+          "number": 2,
+          "slug": "multiple-local-constraints",
+          "title": "多重局部约束",
+          "status": "draft"
+        },
+        {
+          "number": 3,
+          "slug": "simultaneous-arithmetic-approximation",
+          "title": "同时算术逼近",
+          "status": "draft"
+        },
+        {
+          "number": 4,
+          "slug": "absolute-spectral-height",
+          "title": "绝对谱高度",
+          "status": "draft"
+        },
+        {
+          "number": 5,
+          "slug": "core-theorem-and-proof",
+          "title": "核心定理及证明",
+          "status": "draft"
+        },
+        {
+          "number": 6,
+          "slug": "paper-reading",
+          "title": "原始论文精读",
+          "status": "draft"
+        }
       ]
     },
     {
@@ -106,21 +331,91 @@
       "title": "数学应用与研究前沿",
       "english": "Applications and Research Frontiers",
       "goal": "沿着复杂度、组合、超越数论、丢番图几何与解析数论追踪应用；区分论文声明、形式化范围、社区审查与待核问题。",
-      "sources": ["openai/math Family 379–385", "OpenAI Lean formalization docs", "OAI Math Revised", "Arithmetic Tensor Geometry Done Right, Part III"],
+      "sources": [
+        "openai/math Family 379–385",
+        "OpenAI Lean formalization docs",
+        "OAI Math Revised",
+        "Arithmetic Tensor Geometry Done Right, Part III"
+      ],
       "chapters": [
-        { "number": 1, "slug": "matrix-multiplication-complexity", "title": "矩阵乘法复杂度", "status": "planned" },
-        { "number": 2, "slug": "fourier-transform-complexity", "title": "傅里叶变换复杂度", "status": "planned" },
-        { "number": 3, "slug": "integer-multiplication-complexity", "title": "整数乘法复杂度", "status": "planned" },
-        { "number": 4, "slug": "valiant-hierarchy", "title": "Valiant 复杂性层级", "status": "planned" },
-        { "number": 5, "slug": "sunflower-problem", "title": "向日葵问题", "status": "planned" },
-        { "number": 6, "slug": "schanuel-conjecture", "title": "Schanuel 猜想", "status": "planned" },
-        { "number": 7, "slug": "mumford-tate-conjecture", "title": "Mumford–Tate 猜想", "status": "planned" },
-        { "number": 8, "slug": "zeta-values-algebraic-independence", "title": "Zeta 值的代数独立性", "status": "planned" },
-        { "number": 9, "slug": "p-adic-number-theory", "title": "p-adic 数论猜想", "status": "planned" },
-        { "number": 10, "slug": "abc-conjecture", "title": "abc 猜想", "status": "planned" },
-        { "number": 11, "slug": "beal-conjecture", "title": "Beal 猜想", "status": "planned" },
-        { "number": 12, "slug": "riemann-hypothesis", "title": "黎曼猜想相关研究", "status": "planned" },
-        { "number": 13, "slug": "other-papers-and-frontiers", "title": "其他论文与后续理论发展", "status": "planned" }
+        {
+          "number": 1,
+          "slug": "matrix-multiplication-complexity",
+          "title": "矩阵乘法复杂度",
+          "status": "draft"
+        },
+        {
+          "number": 2,
+          "slug": "fourier-transform-complexity",
+          "title": "傅里叶变换复杂度",
+          "status": "draft"
+        },
+        {
+          "number": 3,
+          "slug": "integer-multiplication-complexity",
+          "title": "整数乘法复杂度",
+          "status": "draft"
+        },
+        {
+          "number": 4,
+          "slug": "valiant-hierarchy",
+          "title": "Valiant 复杂性层级",
+          "status": "draft"
+        },
+        {
+          "number": 5,
+          "slug": "sunflower-problem",
+          "title": "向日葵问题",
+          "status": "draft"
+        },
+        {
+          "number": 6,
+          "slug": "schanuel-conjecture",
+          "title": "Schanuel 猜想",
+          "status": "draft"
+        },
+        {
+          "number": 7,
+          "slug": "mumford-tate-conjecture",
+          "title": "Mumford–Tate 猜想",
+          "status": "draft"
+        },
+        {
+          "number": 8,
+          "slug": "zeta-values-algebraic-independence",
+          "title": "Zeta 值的代数独立性",
+          "status": "draft"
+        },
+        {
+          "number": 9,
+          "slug": "p-adic-number-theory",
+          "title": "p-adic 数论猜想",
+          "status": "draft"
+        },
+        {
+          "number": 10,
+          "slug": "abc-conjecture",
+          "title": "abc 猜想",
+          "status": "draft"
+        },
+        {
+          "number": 11,
+          "slug": "beal-conjecture",
+          "title": "Beal 猜想",
+          "status": "draft"
+        },
+        {
+          "number": 12,
+          "slug": "riemann-hypothesis",
+          "title": "黎曼猜想相关研究",
+          "status": "draft"
+        },
+        {
+          "number": 13,
+          "slug": "other-papers-and-frontiers",
+          "title": "其他论文与后续理论发展",
+          "status": "draft"
+        }
       ]
     }
   ]
