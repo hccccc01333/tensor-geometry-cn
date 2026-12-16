@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 在线教材与编写规范
+    url: https://hccccc01333.github.io/tensor-geometry-cn/00-introduction/writing-guide.html
+    about: 提交内容问题前请先看八模块结构、确定性标签与质量红线。
+  - name: OpenAI math 官方仓库
+    url: https://github.com/openai/math
+    about: 研究预印本、更新历史与 Lean 文档的原始出处。

@@ -1,0 +1,24 @@
+{
+  "name": "tensor-geometry-cn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "《张量几何：从入门到前沿》中文开源教材：VitePress + KaTeX + 交互实验 + Python + Lean 4。",
+  "license": "MIT",
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "dev": "vitepress dev website",
+    "build": "vitepress build website",
+    "preview": "vitepress preview website",
+    "test": "python -m unittest discover -s tests -v",
+    "check": "python scripts/check_repo.py",
+    "verify": "pnpm build && pnpm test && pnpm check"
+  },
+  "devDependencies": {
+    "@traptitech/markdown-it-katex": "^3.6.0",
+    "katex": "^0.16.22",
+    "typescript": "^5.9.3",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.24"
+  }
+}

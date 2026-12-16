@@ -1,0 +1,6 @@
+name = "tensor-geometry"
+version = "0.1.0"
+defaultTargets = ["TensorGeometry"]
+
+[[lean_lib]]
+name = "TensorGeometry"

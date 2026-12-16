@@ -1,0 +1,38 @@
+name: 来源 / 许可 / 版本问题
+description: 报告论文版本、Lean 覆盖范围、链接失效、许可或归属问题。
+title: "[source] "
+labels: ["source"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 涉及来源
+      placeholder: OpenAI math Family 382 / unaoya / Arithmetic Tensor Geometry Done Right
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 链接或版本
+      placeholder: https://github.com/openai/math/... / commit hash / access date
+  - type: dropdown
+    id: category
+    attributes:
+      label: 类别
+      options:
+        - 链接失效或迁移
+        - 新版本 / 修订
+        - Lean 形式化覆盖范围
+        - 社区审查 / 勘误
+        - 许可 / 再发行
+        - 引用 / 归属
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 详情与证据
+      description: 请附访问日期、页面摘录或官方文件位置。
+    validations:
+      required: true

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MkDocs
+site/
+
+# VitePress
+website/.vitepress/cache/
+website/.vitepress/dist/
+*.tsbuildinfo
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local research material (never commit third-party PDFs or scratch notes)
+.research/
+*.tmp
+*.bak
+
+# Lean build artifacts
+lean/.lake/
+
+# Node (Markdown lint via npx)
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example

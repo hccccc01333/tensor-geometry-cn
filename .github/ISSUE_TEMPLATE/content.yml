@@ -1,0 +1,61 @@
+name: 内容问题或改进
+description: 报告定义、推导、记号、例题、习题、翻译或结构问题。
+title: "[content] "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢指出问题。请尽量给出**可核对的位置**与**原始来源**（论文标题、版本/commit、定理号、页码）。
+        如果问题涉及尚未核实的预印本结论，请注明来源状态。
+  - type: input
+    id: location
+    attributes:
+      label: 位置
+      description: 文件路径、章/节标题、公式或段落
+      placeholder: textbook/01-tensor-spectrum/01-what-is-a-tensor.md / 命题 1.2
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 定义 / 定理陈述
+        - 证明 / 推导步骤
+        - 记号 / 术语
+        - 例题 / 习题 / 答案
+        - 引用 / 版本 / 来源
+        - 结构 / 教学顺序
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题是什么
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 来源与依据
+      description: 原始论文版本/定理号、英文导论页码、Lean 文档或可复算的计算过程。
+  - type: dropdown
+    id: handling
+    attributes:
+      label: 建议如何处理
+      options:
+        - 直接修正
+        - 先标“待核”并保留讨论
+        - 需要进一步查来源
+      default: 2
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索过现有 Issue。
+          required: true
+        - label: 我已区分“论文声明”“社区审查”“待核”与“教学性解释”。
+          required: false

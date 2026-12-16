@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="张量几何：从入门到前沿">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset=".55" stop-color="#121d38"/>
+      <stop offset="1" stop-color="#1d2357"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ea8ff"/>
+      <stop offset="1" stop-color="#9b8cff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".85" cy=".15" r=".7">
+      <stop offset="0" stop-color="#3b6fff" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#3b6fff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <g transform="translate(92 56)" fill="none" stroke="url(#line)" stroke-width="3">
+    <path d="M112 6 208 164H16Z" stroke-linejoin="round"/>
+    <path d="M68 92H156M112 92V164" stroke="#9fc0ff" stroke-width="1.8" opacity=".85"/>
+    <circle cx="112" cy="6" r="8" fill="#fff" stroke="none"/>
+    <circle cx="16" cy="164" r="8" fill="#fff" stroke="none"/>
+    <circle cx="208" cy="164" r="8" fill="#fff" stroke="none"/>
+    <circle cx="112" cy="92" r="4" fill="#9fc0ff" stroke="none"/>
+  </g>
+
+  <g font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif">
+    <text x="372" y="128" fill="#fff" font-size="64" font-weight="700" letter-spacing="3">张量几何：从入门到前沿</text>
+    <text x="376" y="176" fill="#a9c4ff" font-size="24" letter-spacing="1.5">Tensor Geometry: From Foundations to Frontiers</text>
+    <text x="376" y="224" fill="#dfe8ff" font-size="20" opacity=".88">面向 OpenAI 张量几何研究体系的中文交互式开源教材</text>
+    <g fill="#dbe8ff" font-size="18">
+      <rect x="376" y="246" width="150" height="34" rx="17" fill="#fff" fill-opacity=".1"/>
+      <text x="451" y="269" text-anchor="middle">六卷 · 53 章</text>
+      <rect x="538" y="246" width="100" height="34" rx="17" fill="#fff" fill-opacity=".1"/>
+      <text x="588" y="269" text-anchor="middle">可交互</text>
+      <rect x="650" y="246" width="116" height="34" rx="17" fill="#fff" fill-opacity=".1"/>
+      <text x="708" y="269" text-anchor="middle">可执行</text>
+      <rect x="778" y="246" width="100" height="34" rx="17" fill="#fff" fill-opacity=".1"/>
+      <text x="828" y="269" text-anchor="middle">可验证</text>
+    </g>
+  </g>
+
+  <g transform="translate(1004 84)" opacity=".95">
+    <g fill="#6ea8ff" fill-opacity=".16" stroke="#9fc0ff" stroke-opacity=".55">
+      <rect x="0" y="0" width="42" height="42" rx="8"/>
+      <rect x="54" y="0" width="42" height="42" rx="8"/>
+      <rect x="0" y="54" width="42" height="42" rx="8"/>
+      <rect x="54" y="54" width="42" height="42" rx="8"/>
+    </g>
+    <g fill="#fff">
+      <circle cx="21" cy="21" r="4"/>
+      <circle cx="75" cy="21" r="4"/>
+      <circle cx="21" cy="75" r="4" fill="#9fc0ff"/>
+      <circle cx="75" cy="75" r="4"/>
+    </g>
+  </g>
+</svg>

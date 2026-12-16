@@ -1,0 +1,74 @@
+:root {
+  --vp-c-brand-1: #2457d6;
+  --vp-c-brand-2: #3b6fff;
+  --vp-c-brand-3: #6d5dfc;
+  --vp-c-brand-soft: rgb(36 87 214 / 14%);
+  --vp-font-family-base: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --vp-font-family-mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+}
+
+.dark {
+  --vp-c-brand-1: #8fb4ff;
+  --vp-c-brand-2: #6d97ff;
+  --vp-c-brand-3: #9b8cff;
+  --vp-c-brand-soft: rgb(143 180 255 / 14%);
+}
+
+.VPHero .name {
+  background: linear-gradient(90deg, var(--vp-c-brand-1), #6d5dfc 70%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.VPHero .text {
+  letter-spacing: 0.01em;
+}
+
+.VPHero .tagline {
+  line-height: 1.75;
+}
+
+.VPFeature {
+  border-radius: 0.75rem;
+}
+
+.vp-doc h1 {
+  letter-spacing: 0.01em;
+}
+
+.vp-doc h2 {
+  margin-top: 2.4rem;
+  padding-top: 1.2rem;
+}
+
+.vp-doc blockquote {
+  padding: 0.65rem 1rem;
+  border-left: 0.22rem solid var(--vp-c-brand-1);
+  border-radius: 0 0.4rem 0.4rem 0;
+  background: color-mix(in srgb, var(--vp-c-brand-1) 6%, transparent);
+}
+
+.vp-doc .custom-block {
+  border-radius: 0.55rem;
+}
+
+.vp-doc img {
+  border-radius: 0.55rem;
+}
+
+.vp-doc .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.4rem 0;
+}
+
+.vp-doc table {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 960px) {
+  .vp-doc .thin-table table {
+    width: 100%;
+  }
+}

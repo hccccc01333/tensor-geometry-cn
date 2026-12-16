@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="张量几何中文教材标志">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2457d6"/>
+      <stop offset="1" stop-color="#6d5dfc"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <path d="M32 11 53 47H11Z" fill="none" stroke="url(#g)" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="32" cy="11" r="4.5" fill="#fff"/>
+  <circle cx="11" cy="47" r="4.5" fill="#fff"/>
+  <circle cx="53" cy="47" r="4.5" fill="#fff"/>
+  <path d="M21.5 29 42.5 29M32 29 32 47" stroke="#8fb4ff" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+  <circle cx="32" cy="29" r="3" fill="#8fb4ff"/>
+</svg>

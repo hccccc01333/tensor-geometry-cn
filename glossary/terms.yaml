@@ -1,0 +1,212 @@
+# Tensor Geometry glossary. Keep symbols consistent with textbook.
+# status: sample (used in sample chapters and checked), pending (to be verified).
+- zh: 张量
+  en: tensor
+  symbol: "T ∈ V₁⊗⋯⊗Vₛ"
+  definition: 对每个站点输入分别线性的多重线性对象；选定基后由多指标数组表示。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+  notes: 不要简单等同于“任意多维数组”；坐标依赖基与站点分组。
+
+- zh: 张量积
+  en: tensor product
+  symbol: "V⊗W"
+  definition: 连同双线性映射 ⊗ 满足泛性质的向量空间，用于把不同站点的指标合并。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+
+- zh: 简单张量 / 纯张量
+  en: simple tensor / pure tensor
+  symbol: "u₁⊗⋯⊗uₛ"
+  definition: 可写成每个站点一个向量的张量积的张量。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+
+- zh: 张量秩
+  en: tensor rank
+  symbol: "rank(T)"
+  definition: 把张量写成简单张量之和所需的最少项数。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1", "Landsberg"]
+  notes: 零张量秩为 0；标量秩本教材不实质使用。
+
+- zh: 边界秩
+  en: border rank
+  symbol: "rank̲(T)"
+  definition: 在极限意义下逼近张量的简单张量之和所需的最少项数。
+  status: pending
+  sources: ["Landsberg", "openai/math"]
+  notes: 精确符号与定义待对照原论文。
+
+- zh: 张量收缩
+  en: tensor contraction
+  symbol: "C_{ij}=∑_k A_{ik}B_{kj}"
+  definition: 在对偶指标对上配对求和，得到少两个指标的新张量。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+  notes: 矩阵乘法是其在二阶张量上的特例。
+
+- zh: 张量网络
+  en: tensor network
+  definition: 以张量为顶点、以被收缩指标为边的图。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+  notes: 样章仅作直观使用，严格定义待第一卷后续章节。
+
+- zh: 局部映射
+  en: local map
+  symbol: "A⊗B⊗C"
+  definition: 各站点独立作用的线性映射，不允许跨站点混合指标。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+
+- zh: 限制
+  en: restriction
+  symbol: "X≼Y"
+  definition: X 可由 Y 经各站点局部映射得到。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+
+- zh: 退化
+  en: degeneration
+  definition: 通过参数族极限得到目标张量的过程。
+  status: pending
+  sources: ["Landsberg", "openai/math"]
+
+- zh: 直和
+  en: direct sum
+  symbol: "U⊕V"
+  definition: 在每个站点把向量空间分块直和、交叉块置零的张量运算。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 4"]
+
+- zh: 渐近限制
+  en: asymptotic restriction
+  symbol: "X≲Y"
+  definition: 在次指数直和块数与 o(n) 比特代价下，用 Y 的张量幂构造 X 的张量幂。
+  status: pending
+  sources: ["Strassen 1988", "Arithmetic Tensor Geometry Done Right, Ch. 5"]
+
+- zh: 渐近谱
+  en: asymptotic spectrum
+  definition: 所有谱点构成的集合。
+  status: pending
+  sources: ["Strassen 1988"]
+
+- zh: 谱点
+  en: spectral point
+  symbol: "φ"
+  definition: 满足单调、直和可加、张量积可乘等公理的张量函数。
+  status: pending
+  sources: ["Strassen 1988", "Arithmetic Tensor Geometry Done Right, Ch. 5"]
+
+- zh: 支撑泛函
+  en: support functional
+  definition: 支撑函数诱导的谱泛函；不同文献中名称与范围需核对。
+  status: pending
+  sources: ["Universal points in the asymptotic spectrum of tensors"]
+  notes: 定义与来源待核。
+
+- zh: 割秩
+  en: cut rank
+  symbol: "r_A(T)"
+  definition: 沿站点割 A|Aᶜ 展平所得矩阵的秩。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 2"]
+
+- zh: 平均宽度
+  en: mean width
+  symbol: "Δ(I)"
+  definition: 平面有限点集在各方向投影宽度的归一化平均；多边形情形等于半周长。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 4"]
+
+- zh: 半周长
+  en: half-perimeter
+  symbol: "½(|AB|+|BC|+|CA|)"
+  definition: 三角形情形的平均宽度 Δ。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 0, Ch. 4"]
+
+- zh: 共享标签
+  en: shared label
+  symbol: "D_I(d)"
+  definition: 站点集 I 共同持有同一个 d 值标签的张量。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+  notes: 原书书写约定需在首次正文引用时统一。
+
+- zh: 几何谱泛函
+  en: geometric spectral functional
+  definition: 结合张量渐近谱与站点几何位置的张量测量。
+  status: pending
+  sources: ["ETG paper"]
+
+- zh: 双误差分解
+  en: two-error decomposition
+  symbol: "Y=Z+G+L"
+  definition: 同时分离数值误差 L 与整除误差 G 的分解。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 8"]
+
+- zh: 整除误差
+  en: divisibility error
+  symbol: "G∈2^qℤ"
+  definition: 在指定二进制位上被强制整除的误差项。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 8"]
+
+- zh: p-adic 绝对值
+  en: p-adic absolute value
+  symbol: "|x|ₚ"
+  definition: 由 p-进赋值定义的绝对值，满足超度量三角不等式。
+  status: pending
+  sources: ["Gouvêa"]
+
+- zh: 乘积公式
+  en: product formula
+  symbol: "log|x|_∞+∑ₚ log|x|ₚ=0"
+  definition: 非零有理数在所有位置对数绝对值之和为零。
+  status: pending
+  sources: ["Neukirch", "Arithmetic Tensor Geometry Done Right, Ch. 13"]
+
+- zh: 算术高度
+  en: arithmetic height
+  symbol: "h(T)"
+  definition: 各位置局部范数对数的加权和。
+  status: pending
+  sources: ["Bombieri & Gubler", "Arithmetic Tensor Geometry Done Right, Ch. 13"]
+
+- zh: 阿代尔比较
+  en: adelic comparison
+  definition: 把各位置局部测量损失与全局几何/高度量联系起来的比较理论。
+  status: pending
+  sources: ["OpenAI, Adelic comparison for tensors and Hodge filtrations"]
+
+- zh: 同时阿代尔比较
+  en: simultaneous adelic comparison
+  symbol: "SAC"
+  definition: 多重局部约束下同时进行的阿代尔比较推广。
+  status: pending
+  sources: ["OpenAI, Simultaneous adelic comparison and arithmetic tensor geometry"]
+
+- zh: 绝对谱高度
+  en: absolute spectral height
+  definition: Family 385 中与 projective line 上的谱高度不等式相关的对象。
+  status: pending
+  sources: ["OpenAI, Absolute spectral height inequalities on the projective line"]
+  notes: 精确含义与定义待核。
+
+- zh: 切片秩
+  en: slice rank
+  symbol: "sr(T)"
+  definition: 把张量写成若干“一个站点向量 × 其余站点矩阵”之和的最少项数。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 12"]
+
+- zh: 根号（radical）
+  en: radical
+  symbol: "rad(n)"
+  definition: 正整数 n 的所有不同素因子之积。
+  status: pending
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 15"]

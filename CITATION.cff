@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use these teaching materials, please cite this repository and the original papers/books referenced in the relevant chapters."
+title: "张量几何：从入门到前沿"
+abstract: "面向 OpenAI 张量几何研究体系的中文交互式开源教材（公开设计稿与样章阶段）。融合原始论文、英文导论、社区审查、经典文献、交互实验、Python 与 Lean 4；不构成对研究预印本结论的独立验证。"
+type: book
+authors:
+  - name: "tensor-geometry-cn contributors"
+version: "0.1.0"
+date-released: 2026-12-16
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+repository-code: "https://github.com/hccccc01333/tensor-geometry-cn"
+url: "https://hccccc01333.github.io/tensor-geometry-cn/"
+keywords:
+  - tensor geometry
+  - 张量几何
+  - arithmetic tensor geometry
+  - Euclidean tensor geometry
+  - adelic comparison
+  - mathematics education
+  - lean4
+references:
+  - type: book
+    title: "Arithmetic Tensor Geometry Done Right"
+    authors:
+      - name: "perelman020306"
+    year: 2026
+    url: "https://perelmanai.github.io/atg/"
+  - type: misc
+    title: "Euclidean geometry in the asymptotic spectrum of tensors"
+    authors:
+      - name: "OpenAI"
+    year: 2026
+    url: "https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026"
+  - type: misc
+    title: "Arithmetic tensor geometry"
+    authors:
+      - name: "OpenAI"
+    year: 2026
+    url: "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026"
+  - type: misc
+    title: "Adelic comparison for tensors and Hodge filtrations"
+    authors:
+      - name: "OpenAI"
+    year: 2026
+    url: "https://github.com/openai/math/tree/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026"
+  - type: misc
+    title: "Simultaneous adelic comparison and arithmetic tensor geometry"
+    authors:
+      - name: "OpenAI"
+    year: 2026
+    url: "https://github.com/openai/math/tree/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026"

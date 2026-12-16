@@ -1,0 +1,58 @@
+NOTICE
+======
+
+tensor-geometry-cn — 《张量几何：从入门到前沿》
+
+Copyright (c) 2026 tensor-geometry-cn contributors
+
+1. License summary
+------------------
+
+Unless otherwise stated:
+
+* Original textbook prose, teaching notes, exercises, figures and website content
+  are licensed under the Creative Commons Attribution 4.0 International License
+  (CC BY 4.0). See LICENSE-CONTENT.
+* Source code, scripts, interactive experiments, Lean files and website
+  configuration are licensed under the MIT License. See LICENSE.
+
+2. Third-party sources
+----------------------
+
+This repository links to, cites and discusses third-party research and
+teaching materials. Their licenses remain with their respective authors.
+No third-party PDF, screenshot, large verbatim excerpt or translation is
+archived in this repository unless its license and attribution are verified
+and recorded here.
+
+Key sources (see sources/README.md and sources/references.bib for details):
+
+* OpenAI math repository and preprints
+  https://github.com/openai/math
+  Repository metadata reports Apache-2.0. Individual preprint versions,
+  theorem statements and formalization coverage still require verification.
+
+* @perelman020306, "Arithmetic Tensor Geometry Done Right"
+  https://perelmanai.github.io/atg/
+  Publicly downloadable PDF (125 pages, version checked 2026-12-15).
+  Redistribution license: PENDING VERIFICATION. Not included in this repository.
+
+* unaoya, "Tensor geometry: from asymptotic spectra to number theory"
+  https://unaoya.github.io/tensor-geometry/
+  Used as a teaching/interaction reference. License: PENDING VERIFICATION.
+
+* OAI Math Revised
+  https://mathcommunity.github.io/oai-math-revised/
+  Community review/errata reference. License: PENDING VERIFICATION.
+
+* Other textbooks, videos, tutorials and classical references are listed in
+  sources/ and references/ with status labels. Inclusion of a link is not an
+  endorsement and does not imply permission to redistribute.
+
+3. No warranty
+--------------
+
+This is an independent educational project. It is not affiliated with or
+endorsed by OpenAI. Research preprints discussed here are not peer-reviewed
+claims of this textbook; the textbook does not warrant the correctness of any
+such result. See textbook/00-introduction/sources-and-licenses.md.
