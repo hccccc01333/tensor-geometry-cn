@@ -61,7 +61,7 @@ function updateDimension(target: typeof m, value: number | string) {
 }
 
 function shuffle() {
-  seed.value = (seed.value * 1103515245 + 12345) >>> 0
+  seed.value = (Math.imul(seed.value, 1103515245) + 12345) >>> 0
   step.value = n.value
 }
 

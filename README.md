@@ -126,6 +126,7 @@ pnpm install
 pnpm dev          # 本地预览站点
 pnpm build        # 构建静态站点到 website/.vitepress/dist
 pnpm test         # Python 实验测试
+pnpm test:ts      # 交互实验 TypeScript 核心测试（Node 24）
 pnpm check        # 仓库结构、catalog 与占位章一致性检查
 ```
 

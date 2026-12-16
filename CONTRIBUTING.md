@@ -45,6 +45,7 @@
 pnpm install
 pnpm build
 pnpm test
+pnpm test:ts
 pnpm check
 ```
 
