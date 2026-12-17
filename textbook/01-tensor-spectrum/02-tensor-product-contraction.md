@@ -293,12 +293,12 @@ $m=n=p=2$，乘法次数 $2\cdot2\cdot2=8$，加法次数 $2\cdot2\cdot(2-1)=4$�
 ::: details 参考答案
 1. 乘法 $2\cdot4\cdot3=24$；加法 $2\cdot3\cdot(4-1)=18$。
 2. 收缩后为 $2\times2$ 矩阵 $C_{ij}=\sum_{k=1}^3T_{ijk}v_k$。乘法次数 $2\cdot2\cdot3=12$，加法次数 $2\cdot2\cdot(3-1)=8$。
-3. 第一个向量的第 $i$ 个分量为
+3. 第一个表达式的第 $i$ 个分量为
    $$
    \bigl((AB)v\bigr)_i=\sum_j\Bigl(\sum_k A_{ik}B_{kj}\Bigr)v_j
    =\sum_{j,k}A_{ik}B_{kj}v_j,
    $$
-   第二个为
+   第二个表达式的第 $i$ 个分量为
    $$
    \bigl(A(Bv)\bigr)_i=\sum_k A_{ik}\Bigl(\sum_j B_{kj}v_j\Bigr)
    =\sum_{k,j}A_{ik}B_{kj}v_j.
