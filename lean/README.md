@@ -6,7 +6,7 @@
 
 | 文件 | 内容 | 对应章节 | 范围 |
 | --- | --- | --- | --- |
-| `TensorGeometry/Basic.lean` | 三指标共享标签 `sharedLabel` 的定义；对角坐标取值 1；非对角坐标取值 0 | 第一卷 第 1 章 | 仅为最小定义/引理，**不是**张量秩或预印本定理的形式化 |
+| `TensorGeometry/Basic.lean` | 共享标签张量的**坐标数组模型** `SharedLabelArray`，以及 `sharedLabel` 在固定标准基下的定义、对角取 1、非对角取 0 | 第一卷 第 1 章 | 仅为最小坐标模型；**不是**抽象多重线性映射、张量积、基变换、张量秩或预印本定理的形式化 |
 | `TensorGeometry.lean` | 库入口，导入 `TensorGeometry.Basic` | — | — |
 
 ## 版本

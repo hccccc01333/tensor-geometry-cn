@@ -18,9 +18,11 @@ sources:
 
 ## 01 数学直觉
 
-矩阵描述两个指标之间的线性关系。例如一个 $m\times n$ 矩阵 $A$ 的条目 $A_{ij}$ 同时依赖行指标 $i$ 和列指标 $j$，并且对固定另一个指标时，它对每个指标都是线性的。
+矩阵可以看作某个线性映射的坐标表示。选定定义域和值域的基后，第 $i$ 行第 $j$ 列的元素记录了第 $j$ 个基向量在像中沿第 $i$ 个基方向的坐标。这里 $i,j$ 只是离散的基向量编号，谈不上矩阵元素“对指标线性”；真正具有线性性质的是这个矩阵所表示的映射。
 
-很多问题天然有三个或更多指标。设三位读者 $A,B,C$ 各选一个比特 $i,j,k\in\{0,1\}$，记录
+当一个线性对象同时涉及三个或更多向量空间时，就需要多个指标一起记录它的坐标。每个指标所属的独立位置称为一个**站点**（site）：一个站点对应一个向量空间，也对应一个指标。三阶张量有三个站点；若同一个指标同时出现在若干站点上，就称它为这些站点**共享的指标**。
+
+先看一个最简单的三站点例子。设三位读者 $A,B,C$ 各选一个比特；为了和后面基的编号一致，把比特 0、1 改写为 1、2（下文 $i,j,k\in\{1,2\}$），并把第 $r$ 个基向量记作 $e_r$。记录
 
 $$
  T_{ijk}=
@@ -62,6 +64,12 @@ $$
 ## 03 严格数学定义
 
 设 $K$ 是域（本教材主要在 $K=\mathbb R$ 或 $\mathbb C$ 上工作），$V_1,\dots,V_s$ 是 $K$ 上的有限维向量空间。对每个 $k$ 记 $V_k^*=\operatorname{Hom}_K(V_k,K)$ 为其对偶空间。
+
+先说明为什么输入用 $V_k^*$。取 $V=\mathbb R^2$，$V$ 上的一个**线性泛函**就是形如
+$$
+ \alpha(x,y)=ax+by\qquad(a,b\in\mathbb R)
+$$
+的映射：它接收一个向量 $(x,y)$，输出一个数。所有这样的 $\alpha$ 构成 $V^*$。可以把 $\alpha$ 想成一个“读数规则”；在单个站点上，张量接收一个这样的读数规则并输出一个数。对多个站点，张量分别接收每个站点的一个线性泛函，输出一个数，这就是下面“多重线性”的含义。特别地，$V$ 的一组基 $\{e_i\}$ 决定了对偶基 $\{\varepsilon^i\}$，它满足 $\varepsilon^i(e_j)=\delta^i_j$；于是张量在对偶基元组 $(\varepsilon^{i_1},\dots,\varepsilon^{i_s})$ 处的值就是坐标 $T_{i_1\cdots i_s}$。
 
 **定义 1.1（张量）**。一个 **$s$ 阶张量**（每个站点一个指标）是一个多重线性映射
 
@@ -157,7 +165,7 @@ $$
 
 **证明。** 若 $I_2=u\otimes v$，则 $u_1v_1=1$ 且 $u_2v_2=1$，所以 $u_1,v_2\neq0$。于是 $(u\otimes v)_{12}=u_1v_2\neq0$，与 $I_2$ 的右上角为 0 矛盾。另一方面 $I_2$ 是二阶张量，其矩阵秩为 2，正好等于张量秩。$\square$
 
-同样的论证对任意域和任意维数成立：$I_d$ 的矩阵秩为 $d$，不是简单张量。与之相对，全 1 矩阵
+同样的论证对任意域和任意维数 $d\ge2$ 成立：$I_d$ 的矩阵秩为 $d$，不是简单张量。一般地，若 $I_d=u\otimes v$，则对角线上 $u_iv_i=1$，故所有 $u_i,v_i\ne0$；取 $i\ne j$ 得 $0=(u\otimes v)_{ij}=u_iv_j\ne0$，矛盾。注意 $d=1$ 时 $I_1=[1]$ 是简单张量，所以条件 $d\ge2$ 不可省略。与之相对，全 1 矩阵
 
 $$
  \begin{pmatrix}1&1\\1&1\end{pmatrix}
@@ -211,20 +219,21 @@ k=2: [[0, 0], [0, 1]]
 nonzero coordinates: [(0, 0, 0), (1, 1, 1)]
 ```
 
-打开 `experiments/python/tensor_basics.py` 可以修改维数与矩阵，再运行一次。注意：这是对有限例子的精确计算，不替代命题 1.1–1.3 的一般证明。
+打开 `experiments/python/tensor_basics.py` 可以修改维数与矩阵，再运行一次。程序中的下标从 0 开始（Python 习惯），正文从 1 开始，两者只是重新编号。注意：这是对有限例子的精确计算，不替代命题 1.1–1.3 的一般证明。
 
 ## 06 形式化证明
 
-本章只把最基本的“共享标签”定义放进 Lean 4，不声称形式化了整章。代码在仓库的 `lean/TensorGeometry/Basic.lean`：
+本章只把最基本的“共享标签”放进 Lean 4，不声称形式化了整章。需要特别说明：下面的 `SharedLabelArray` 是**固定基下共享标签张量的坐标数组模型**（三维自然数数组），不是第 1 章定义的抽象多重线性映射；它没有形式化张量积、基变换或张量秩。代码在仓库的 `lean/TensorGeometry/Basic.lean`：
 
 ```lean
 namespace TensorGeometry
 
-/-- A 3-way tensor of format `d × d × d` with natural-number entries. -/
-abbrev Tensor3 (d : Nat) := Fin d → Fin d → Fin d → Nat
+/-- Coordinate array model of a 3-way shared-label tensor:
+format `d × d × d` with natural-number entries (fixed standard basis). -/
+abbrev SharedLabelArray (d : Nat) := Fin d → Fin d → Fin d → Nat
 
 /-- The shared-label tensor: 1 on the diagonal and 0 elsewhere. -/
-def sharedLabel (d : Nat) : Tensor3 d :=
+def sharedLabel (d : Nat) : SharedLabelArray d :=
   fun i j k => if i = j ∧ j = k then 1 else 0
 
 @[simp] theorem sharedLabel_on_diagonal (d : Nat) (i : Fin d) :
@@ -259,7 +268,7 @@ $$
 
 1. 若 $\dim V=2,\dim W=3,\dim U=4$，求 $\dim(V\otimes W\otimes U)$，并写出乘积基的一般形式。
 2. 判断矩阵 $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ 是否为简单张量。若是，写出一个分解。
-3. 对一致性张量 $D(3)=e_1^{\otimes3}+e_2^{\otimes3}+e_3^{\otimes3}$，沿割 $A\mid BC$ 展平（把 $i$ 作为行，$(j,k)$ 作为列）。写出 $3\times9$ 矩阵并求秩。
+3. 对一致性张量 $D(3)=e_1^{\otimes3}+e_2^{\otimes3}+e_3^{\otimes3}$，把第一个指标 $i$ 作为行、把 $(j,k)$ 作为列，写出 $3\times9$ 矩阵，并求它的秩。
 4. 证明：若 $T\neq0$ 是简单张量，则 $\operatorname{rank}(T)=1$；反之，秩为 1 的非零张量一定是简单张量。
 
 ::: details 参考答案

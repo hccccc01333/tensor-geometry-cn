@@ -8,6 +8,35 @@
   sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
   notes: 不要简单等同于“任意多维数组”；坐标依赖基与站点分组。
 
+- zh: 站点
+  en: site
+  definition: 张量结构中一个独立的位置；每个站点对应一个向量空间、一个指标。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1"]
+  notes: 三阶张量有三个站点；“局部映射”就是每个站点各自作用一个线性映射。
+
+- zh: 对偶空间
+  en: dual space
+  symbol: "V*"
+  definition: 从 V 到基域 K 的全体线性映射组成的向量空间；其元素是线性泛函。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 1；标准线性代数"]
+  notes: 例：R² 上的线性泛函形如 α(x,y)=ax+by。
+
+- zh: 线性泛函
+  en: linear functional
+  definition: 接收一个向量、输出一个标量的线性映射，是 V* 的元素。
+  status: sample
+  sources: ["标准线性代数"]
+
+- zh: 共享指标 / 共享标签
+  en: shared index / shared label
+  symbol: "D_I(d)"
+  definition: 同时属于若干站点（站点集 I）的同一个指标；D_I(d) 表示 I 上共享一个 d 值标签的张量。
+  status: sample
+  sources: ["Arithmetic Tensor Geometry Done Right, Ch. 0–1"]
+  notes: 原书多用 shared label；样章中“共享指标”与“共享标签”视为同一概念的不同说法。
+
 - zh: 张量积
   en: tensor product
   symbol: "V⊗W"

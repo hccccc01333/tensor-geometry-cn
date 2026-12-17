@@ -13,6 +13,10 @@ description: 张量几何中文教材的中英文术语、符号、简短定义�
 | 中文 | English | 记号 | 简短说明 | 状态 |
 | --- | --- | --- | --- | --- |
 | 张量 | tensor | $T\in V_1\otimes\cdots\otimes V_s$ | 对每个站点输入分别线性的多重线性对象 | 样章已用 |
+| 站点 | site | — | 张量结构中一个独立的位置，对应一个向量空间和一个指标 | 样章已用 |
+| 对偶空间 | dual space | $V^*$ | 从 $V$ 到基域 $K$ 的所有线性映射（线性泛函）组成的向量空间 | 样章已用 |
+| 线性泛函 | linear functional | $\alpha\in V^*$ | 接收一个向量、输出一个标量的线性映射，例如 $\alpha(x,y)=ax+by$ | 样章已用 |
+| 共享指标（共享标签） | shared index / shared label | — | 同时属于若干站点的同一个指标；$D_I(d)$ 是 $I$ 共享一个 $d$ 值标签的张量 | 样章已用 |
 | 张量积 | tensor product | $V\otimes W$ | 满足双线性泛性质的向量空间；指标按站点合并 | 样章已用 |
 | 简单张量 / 纯张量 | simple / pure tensor | $u_1\otimes\cdots\otimes u_s$ | 可写成一个逐站点张量积的张量 | 样章已用 |
 | 张量秩 | tensor rank | $\operatorname{rank}(T)$ | 写成简单张量之和所需的最少项数 | 样章已用 |
