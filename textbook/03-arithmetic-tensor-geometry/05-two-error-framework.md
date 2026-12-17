@@ -21,7 +21,7 @@ verifiedAgainst: []
 
 ## 03 严格数学定义
 
-双误差分解同上；对平面站点集 S 记 $P(T)=\sup_H H(T)$ 为所有兼容平面价格的上确界；$w(Y)$ 是独立共享标签的加权成本。令 $N_Y$ 是条目数、diam(S) 为最大站点距离、$\Delta(S)$ 为平均宽度，α,β,θ 如上。
+双误差分解同上；对平面站点集 S 记 $P(T)=\sup_H H(T)$，上确界取遍所有（不要求齐次的）普通兼容平面系统；$w(Y)$ 是独立共享标签的加权成本。令 $N_Y$ 是条目数、diam(S) 为最大站点距离、$\Delta(S)$ 为平均宽度，α,β,θ 如上。
 
 ## 04 逐步数学推导
 
@@ -29,7 +29,7 @@ verifiedAgainst: []
 $$
  \theta w(Y)-P(Z)\le(\alpha+\beta)\operatorname{diam}(S)\log_2N_Y+\Delta(S)\log_2 3.
 $$
-这个界把误差/分母的损失集中到 $(\alpha+\beta)$ 中：当 ε→0 且 b/q→0 时，它恢复第 2 卷的无误差平面下界（相差一个固定 log 3）。证明思路是先在单割得到行列式下界，再在所有平面上作谱平均；完整证明属于研究预印本，本教材只记录其结构。
+这个界把误差/分母的损失集中到 $(\alpha+\beta)$ 中：当 ε→0 且 b/q→0 时，它恢复第 2 卷的无误差平面下界（相差一个固定 log 3）。原论文的 Theorem 1.1 写作 $\theta(P(Y)-P(Z))\le\cdots$；原书 9.2 使用 $P(Y)=w(Y)$ 把它改写成上面的（略弱的）$\theta w(Y)-P(Z)$ 形式。完整证明见论文的 `[AT]` Theorem 1.1 与 §8（Theorem 8.1）；本教材只记录其结构，不重证。
 
 ## 05 可执行实验
 
@@ -54,4 +54,4 @@ $$
 | 教材内容 | 来源 | 位置 / 编号 | 状态 |
 | --- | --- | --- | --- |
 | 平面双误差定理、θ 与误差参数 | *Arithmetic Tensor Geometry Done Right* | Ch. 9, pp. 55–58 | 已核（PDF 2026-12-15，教材引用） |
-| 原论文主定量定理 | OpenAI, *Arithmetic tensor geometry*；原书标注 [AT] Theorem 1.1 | 编号以原论文为准，待核 | 论文声明 |
+| 原论文主定量定理 | OpenAI, *Arithmetic tensor geometry*；原书标注 [AT] Theorem 1.1 | 论文第 2–3 页 Theorem 1.1、§8 Theorem 8.1（已读陈述，证明待核） | 论文声明 |

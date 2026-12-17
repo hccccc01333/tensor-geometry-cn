@@ -50,6 +50,6 @@ verifiedAgainst: []
 
 | 教材内容 | 来源 | 位置 / 编号 | 状态 |
 | --- | --- | --- | --- |
-| Hodge 滤过比较的结论 | OpenAI, *Adelic comparison for tensors and Hodge filtrations* | 摘要；§H1、Theorem H.1 等编号待核 | 论文声明 |
+| Hodge 滤过比较的结论 | OpenAI, *Adelic comparison for tensors and Hodge filtrations* | 摘要、§H1（Comparison on two sets of embeddings）、Theorem H.1；标题已核，证明待核 | 论文声明 |
 | 周期、对数与路径 | *Arithmetic Tensor Geometry Done Right* | Ch. 17, pp. 99–101 | 已核（PDF 2026-12-15；教学性解释） |
 | Hodge 理论背景 | Voisin, *Hodge Theory and Complex Algebraic Geometry* | 待核 | 待核 |

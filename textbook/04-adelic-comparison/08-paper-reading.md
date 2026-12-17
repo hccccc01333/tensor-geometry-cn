@@ -18,7 +18,7 @@ AC 论文 218 页，包含张量阿代尔比较与 Hodge 滤过两个大块。�
 
 ## 02 可视化理解
 
-论文地图：Part A（张量阿代尔比较：定义、局部测量、全局测量、乘积公式、主定理）→ Part H（Hodge 滤过比较：§H1 假设、Theorem H.1、§B 应用）。具体章节字母标题需以原文为准。
+论文分两个 Part：Part I（Adelic comparison and transport energy，§A–C）的 §A 给出张量阿代尔比较、乘积不等式、谱比较与高度估计，主定理在 §A 的 Theorem A.1；Part II（Finite measurements of Hodge filtrations，§D–H）构造 Hodge 滤过的有限测量，§H（Arithmetic transport）给出跨嵌入的算术转移，Theorem H.1 位于 §H，§H1 是 “Comparison on two sets of embeddings”，§H10 是 “Simultaneous choice of embeddings and phases”。
 
 ## 03 严格数学定义
 
@@ -29,9 +29,9 @@ AC 论文 218 页，包含张量阿代尔比较与 Hodge 滤过两个大块。�
 **阅读步骤**：
 1. 读摘要与引言，写出三条要证明的不等式（局部上界、全局期望、Hodge 同时比较）。
 2. 回到 Ch.4–7 准备乘积公式、高度与 Tate/adelic 基础；对照英文导论 Ch.13。
-3. 在 Part A 先只看标量与矩阵例子，确认 Smith 标准形原型的每一步。
+3. 在 §A 先只看标量与矩阵例子，确认 Smith 标准形原型的每一步。
 4. 再看一般张量的局部函数构造与主定理的假设、量词（尤其是“同一个 H 对所有 T、λ”）。
-5. 最后读 Hodge 部分，只要求理解“固定测试列表、每个尺度选同一对嵌入”的结论与范围，具体定理编号标待核。
+5. 最后读 Part II（§D–H），重点看 §H 的 Theorem H.1 与 §H10（同时选择嵌入与相位）；证明细节可先跳过。
 
 ## 05 可执行实验
 
