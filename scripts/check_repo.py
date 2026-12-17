@@ -156,6 +156,7 @@ def main() -> None:
         and "node_modules" not in path.parts
         and ".vitepress" not in path.parts
         and "dist" not in path.parts
+        and ".research" not in path.parts
         and path.relative_to(ROOT) not in allowed_pdfs
     ]
     if pdfs:

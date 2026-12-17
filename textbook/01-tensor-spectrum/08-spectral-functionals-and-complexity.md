@@ -24,13 +24,13 @@ $M_n$ 的网络有四个“输入腿”（$A$ 的 $i,k$ 与 $B$ 的 $k,j$）和�
 
 ## 03 严格数学定义
 
-**定义 8.1（矩阵乘法张量）**。令 $M_n=\sum_{i,j,k=1}^n e_{ik}\otimes e_{kj}\otimes e_{ij}$ 的影子系数：更标准地，取三个空间 $V=\mathbb C^{n\times n}$ 及双线性映射 $(A,B)\mapsto AB$，其结构张量 $T_n$ 的坐标满足
+**定义 8.1（矩阵乘法张量）**。取 $V=\mathbb C^{n\times n}$，把矩阵乘法看成双线性映射 $m_n:V\times V\to V$，$(A,B)\mapsto AB$。它在自然基下的结构张量记为 $M_n$，坐标满足
 
 $$
- T_n^{(i,k),(k,j),(i,j)}=1.
+ (M_n)_{(i,k),(k,j),(i,j)}=1.
 $$
 
-评价 $T_n$ 的秩下界（对 $n$ 的增长阶）就给出 $\omega$ 的界：若对无限多 $n$ 有 $R(T_n)\le n^\tau$，则 $\omega\le\tau$。
+也就是 $M_n=\sum_{i,j,k=1}^n e_{ik}\otimes e_{kj}\otimes e_{ij}$（第三个因子取与输出坐标配对的对偶基；这里只关心秩，基的写法不影响结论）。控制 $M_n$ 的秩上界（对 $n$ 的增长阶）就给出 $\omega$ 的上界：若对无限多 $n$ 有 $R(M_n)\le n^\tau$，则 $\omega\le\tau$。
 
 **定义 8.2（渐近秩，按精确秩）**。对非零张量 $T$，定义
 

@@ -21,12 +21,16 @@ ATG 的域迹方法只比较复嵌入与单个素数处的整除；阿代尔比�
 
 ## 03 严格数学定义
 
-AC 论文摘要中的表述：对最优纯虚数域 K 上张量，取全局测量 H 与每个位置 v 的局部测量分布 $P_v$。对每个 λ>0 与所有非零张量 T：
+原书 Ch. 13（pp. 79–80）对 AC 主定理的转述：取全虚数域（totally imaginary，没有实嵌入；必要时可添入 $i$ 做到）$K$，对每个 $\lambda>0$，存在局部测量的概率分布 $P_v$ 与同一个全局测量 $H$，使对所有非零张量 $T$：
 $$
  P_v(T)\le H(T)+λ\log F_v(T),\qquad
  \sum_v n_v\bigl(\mathbb E P_v(T)-H(T)\bigr)\ge0,
 $$
-同一 H 对所有 T、λ 通用，且 H、P_v 对张量积可加。全局间隙之和 $\sum_v n_v\mathbb E g_v\le λ h(T)$，其中 $g_v=H(T)+λ\log F_v(T)-P_v(T)\ge0$。
+同一个 $H$ 对所有 $T$ 和所有 $\lambda>0$ 通用；$H$ 与 $P_v$ 对张量积可加，且对非零标量 $c\in K^\times$ 有 $H(c)=0$、$P_v(c)=\lambda\log|c|_v$（见 `[AC]` Theorem A.1）。定义局部间隙
+$$
+ g_v=H(T)+\lambda\log F_v(T)-P_v(T)\ge0,
+$$
+则期望间隙的加权和满足 $\sum_v n_v\mathbb E g_v\le\lambda h(T)$。
 
 ## 04 逐步数学推导
 
@@ -58,5 +62,5 @@ $$
 
 | 教材内容 | 来源 | 位置 / 编号 | 状态 |
 | --- | --- | --- | --- |
-| 阿代尔比较主要结论 | OpenAI, *Adelic comparison for tensors and Hodge filtrations* | 摘要；§A 主定理（编号待核） | 论文声明 |
+| 阿代尔比较主要结论 | OpenAI, *Adelic comparison for tensors and Hodge filtrations* | 摘要与引言已核；Theorem A.1 经原书 Ch. 13 p. 79 转述（原文编号待核） | 论文声明（摘要/引言已核） |
 | 矩阵 Smith 标准形原型与高度预算 | *Arithmetic Tensor Geometry Done Right* | Ch. 13, pp. 78–80 | 已核（PDF 2026-12-15） |

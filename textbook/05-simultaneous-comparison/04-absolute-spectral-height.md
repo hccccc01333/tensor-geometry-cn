@@ -17,11 +17,21 @@ verifiedAgainst: []
 
 ## 02 可视化理解
 
-在 P^1 上，0 与 ∞ 是两个特殊点；一个代数点 x 在每个有限位置 v 都有一个“接近程度” c_v 与一阶层 d_v；论文用二次型 b_2(c_v,d_v) 累加来给同时接近的总限制，类似一般化的乘积公式。
+在 P^1 上，0 与 ∞ 是两个特殊点；一个代数点 x 在每个有限位置 v 都有一个“接近程度” $c_v=|\nu_v(x)|$ 与一阶截断量 $d_v$；论文用二次型 $b_T(c_v,d_v)$ 累加来给同时接近的总限制，类似一般化的乘积公式。
 
 ## 03 严格数学定义
 
-从摘要看，对 $x∈\overline{\mathbb Q}\setminus\mathbb Q$（取有限 Galois 扩张 E），在每个有限位置 v 用 $\nu_v=-\log|\cdot|_v$，定义权重与绝对高度 $h_2(x)$（含无穷嵌入的 $+\log(1+|\tau x|^2)$ 项以及有限位置的正部），并定义 c_v=|ν_v(x)|、d_v 为一阶层的截断量。论文证明在平衡条件下，$\sum_v n_v b_2(c_v,d_v)$ 由 $2h_2(x)$ 减一个显式常数控制（Theorem 1.1，摘要/引言）；还给出 totally real 情形的改进常数。
+对 $x\in\overline{\mathbb Q}\setminus\mathbb Q$（取有限 Galois 扩张 $E/\mathbb Q$），在每个有限位置 $v\mid p$ 写 $\nu_v=-\log|\cdot|_v$（$\nu_v(p)=\log p$），权重 $n_v=[E_v:\mathbb Q_p]/[E:\mathbb Q]$。绝对高度定义为
+$$
+ h_2(x)=\frac{1}{2[E:\mathbb Q]}\sum_{\tau:E\hookrightarrow\mathbb C}\log\bigl(1+|\tau x|^2\bigr)
+ +\sum_{v}\ n_v\max\{0,-\nu_v(x)\}.
+$$
+令 $t_v=x$（若 $\nu_v(x)\ge0$）或 $1/x$（否则），并用论文中的一阶截断定义
+$d_v=\min\{c_v,\nu_v(\partial t_v)\}$，其中 $c_v=|\nu_v(x)|$。对 $T>1$、$d\le c$，定义
+$$
+ b_T(c,d)=d-\frac{\bigl(\sqrt{Td_+}-\sqrt{2c-d}\bigr)_+^2}{T-1},\qquad y_+=\max\{y,0\}.
+$$
+论文的 Theorem 1.1 给出（$x$ 非有理）：对 $T=2$ 有 $\sum_v n_v b_2(c_v,d_v)<2h_2(x)-0.8588$；若 $x$ 是全实数（totally real），对 $T=3$ 有 $\sum_v n_v b_3(c_v,d_v)<2h_2(x)-1.3753$。摘要还说明：先在平衡条件下证明，再对非有理点通过调整目标高度去掉该条件。
 
 ## 04 逐步数学推导
 
@@ -49,5 +59,5 @@ verifiedAgainst: []
 
 | 教材内容 | 来源 | 位置 / 编号 | 状态 |
 | --- | --- | --- | --- |
-| 绝对谱高度、Theorem 1.1、两层估计 | OpenAI, *Absolute spectral height inequalities on the projective line*（2026-12-14） | 摘要、引言；Theorem 1.1 | 论文声明（本次仅读摘要/引言） |
+| 绝对谱高度公式、b_T 二次型、Theorem 1.1 | OpenAI, *Absolute spectral height inequalities on the projective line*（2026-12-14） | 第 1 页（摘要、引言、Theorem 1.1）已核读；证明待核 | 已核（第 1 页）；其余待核 |
 | 一般高度理论 | Bombieri & Gubler, *Heights in Diophantine Geometry* | 待核 | 待核 |

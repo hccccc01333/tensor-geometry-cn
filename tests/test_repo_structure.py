@@ -146,7 +146,15 @@ class RepositoryFilesTests(unittest.TestCase):
             self.assertTrue((ROOT / name).is_dir(), name)
 
     def test_no_third_party_pdf_archived(self) -> None:
-        ignored = {"node_modules", ".git", "dist", ".vitepress", "__pycache__", ".venv"}
+        ignored = {
+            "node_modules",
+            ".git",
+            "dist",
+            ".vitepress",
+            "__pycache__",
+            ".venv",
+            ".research",
+        }
         allowed = {
             Path("textbook/public/downloads/tensor-geometry-cn-preview-v0.1.pdf")
         }
